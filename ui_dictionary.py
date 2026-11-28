@@ -36,7 +36,7 @@ COLORS = {
 }
 
 MODE_LABELS = {
-    "dinamico": "Dinâmico (TCC: RMSE + Cosseno + DTW)",
+    "dinamico": "Dinâmico (TCC: RMSE + Cosseno)",
     "estrito": "Estrito (Regras dos Dedos + Geometria)",
 }
 LABEL_TO_MODE = {v: k for k, v in MODE_LABELS.items()}

@@ -66,10 +66,11 @@ CAMERA_RECONNECT_DELAY = 2000
 
 
 class CameraStream:
-    """Gerencia a captura de frames da câmera em uma thread separada."""
+    """Gerencia a captura de frames da câmera (índice USB/Virtual ou URL IP) em thread separada."""
 
-    def __init__(self, index, timeout=CAMERA_OPEN_TIMEOUT):
+    def __init__(self, index, timeout=CAMERA_OPEN_TIMEOUT, preferred_backend=None):
         self.index = index
+        self.backend = preferred_backend
         self.ret = False
         self.frame = None
         self.running = True
@@ -78,7 +79,7 @@ class CameraStream:
         self._open_success = False
         self._open_error = None
 
-        self.cap = self._open_with_timeout(index, timeout)
+        self.cap = self._open_with_timeout(index, timeout, preferred_backend)
         if self.cap is None or not self.cap.isOpened():
             self._open_error = f"Não foi possível abrir câmera {index}"
             self.running = False
@@ -90,18 +91,71 @@ class CameraStream:
         self.thread = threading.Thread(target=self._update, daemon=True)
         self.thread.start()
 
-    def _open_with_timeout(self, index, timeout):
-        """Tenta abrir a câmera testando backends OpenCV com timeout."""
+    def _open_with_timeout(self, index, timeout, preferred_backend=None):
+        """Tenta abrir câmera testando backends OpenCV (DSHOW, MSMF, ANY) ou URL IP do DroidCam."""
+        if isinstance(index, str):
+            raw_url = index.strip()
+            # Se o usuário informar apenas IP ou IP:porta (ex: 192.168.0.163 ou 192.168.0.163:4747),
+            # monta automaticamente os endpoints HTTP padrão do DroidCam
+            if not raw_url.startswith(("http://", "https://", "rtsp://")):
+                host_port = raw_url if ":" in raw_url else f"{raw_url}:4747"
+                candidates = [
+                    f"http://{host_port}/video",
+                    f"http://{host_port}/mjpegfeed?640x480",
+                ]
+            elif raw_url.rstrip("/").count("/") == 2:
+                base = raw_url.rstrip("/")
+                candidates = [f"{base}/video", f"{base}/mjpegfeed?640x480", raw_url]
+            else:
+                candidates = [raw_url]
+
+            for url in candidates:
+                result = [None]
+
+                def try_url(u=url):
+                    try:
+                        c = cv2.VideoCapture(u)
+                        if c is not None and c.isOpened():
+                            ok, fr = c.read()
+                            if ok and fr is not None and fr.size > 0:
+                                result[0] = c
+                                return
+                            c.release()
+                    except Exception:
+                        pass
+                    result[0] = None
+
+                t = threading.Thread(target=try_url, daemon=True)
+                t.start()
+                t.join(timeout=timeout)
+                if not t.is_alive() and result[0] is not None:
+                    self.backend = cv2.CAP_ANY
+                    return result[0]
+            return None
+
         cap = None
-        result = [None]
         backends = [cv2.CAP_DSHOW, cv2.CAP_MSMF, cv2.CAP_ANY]
+        if preferred_backend is not None and preferred_backend in backends:
+            backends = [preferred_backend] + [b for b in backends if b != preferred_backend]
 
         for backend in backends:
+            result = [None]
+
             def try_open(idx=index, be=backend):
                 try:
-                    result[0] = cv2.VideoCapture(idx, be)
+                    c = cv2.VideoCapture(idx, be)
+                    if c is not None and c.isOpened():
+                        # Confirma que o backend entrega frames reais (evita falso-positivo em virtual cam)
+                        for _ in range(5):
+                            ok, fr = c.read()
+                            if ok and fr is not None and fr.size > 0:
+                                result[0] = c
+                                return
+                            time.sleep(0.02)
+                        c.release()
                 except Exception:
-                    result[0] = None
+                    pass
+                result[0] = None
 
             t = threading.Thread(target=try_open, daemon=True)
             t.start()
@@ -112,27 +166,68 @@ class CameraStream:
 
             if result[0] is not None and result[0].isOpened():
                 cap = result[0]
+                self.backend = backend
                 break
-            elif result[0] is not None:
-                try:
-                    result[0].release()
-                except Exception:
-                    pass
         return cap
 
     def _configure_camera(self):
-        """Configura resolução e buffer mínimo para baixa latência."""
-        if self.cap is None:
+        """Configura resolução 640x480 apenas em DirectShow; em MSMF evita renegociar stream virtual."""
+        if self.cap is None or isinstance(self.index, str):
             return
-        self.cap.set(cv2.CAP_PROP_BUFFERSIZE, 1)
-        self.cap.set(cv2.CAP_PROP_FRAME_WIDTH, 640)
-        self.cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 480)
+        if self.backend == cv2.CAP_DSHOW:
+            self.cap.set(cv2.CAP_PROP_BUFFERSIZE, 1)
+            curr_w = int(self.cap.get(cv2.CAP_PROP_FRAME_WIDTH))
+            curr_h = int(self.cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+            if (curr_w, curr_h) != (640, 480):
+                self.cap.set(cv2.CAP_PROP_FRAME_WIDTH, 640)
+                self.cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 480)
+
+    @staticmethod
+    def _is_droidcam_blank_green(frame) -> bool:
+        """Detecta buffer I420 zerado (R=0, B=0, G~77..136 uniforme) quando a Virtual Camera do DroidCam está OFF."""
+        if frame is None or frame.ndim != 3 or frame.shape[2] != 3:
+            return False
+        sub = frame[::16, ::16]
+        b_max = int(sub[:, :, 0].max())
+        g_min, g_max = int(sub[:, :, 1].min()), int(sub[:, :, 1].max())
+        r_max = int(sub[:, :, 2].max())
+        return b_max <= 4 and r_max <= 4 and 65 <= g_min <= 145 and (g_max - g_min) <= 4
+
+    @staticmethod
+    def _draw_droidcam_green_hint(frame):
+        """Desenha instruções exatas quando o driver DroidCam Video no Windows 11 entrega buffer I420 zerado (verde)."""
+        out = frame.copy()
+        out[:] = (28, 24, 20)
+        h, w = out.shape[:2]
+        cv2.rectangle(out, (20, h // 2 - 95), (w - 20, h // 2 + 95), (38, 44, 62), -1)
+        cv2.rectangle(out, (20, h // 2 - 95), (w - 20, h // 2 + 95), (59, 130, 246), 2)
+        lines = [
+            "DROIDCAM: DRIVER VIRTUAL DO WINDOWS ENTREGANDO TELA VERDE",
+            "Causa: driver recem-instalado sem reiniciar o Windows ou conexao caida.",
+            "Solucao A (Driver Virtual): reinicie o Windows 1x (ou no DroidCam PC:",
+            "   Menu File -> Exit, abra como Administrador e reconecte o celular).",
+            "Solucao B (Direto p/ Wi-Fi, sem driver): feche o DroidCam no PC e",
+            "   clique no botao 'IP' ao lado da camera usando o IP do app no celular!",
+        ]
+        y0 = h // 2 - 62
+        for i, txt in enumerate(lines):
+            scale = 0.47 if i == 0 else 0.43
+            col = (96, 200, 255) if i == 0 else (235, 240, 248)
+            thick = 2 if i == 0 else 1
+            cv2.putText(out, txt, (34, y0 + i * 26), cv2.FONT_HERSHEY_SIMPLEX, scale, col, thick, cv2.LINE_AA)
+        return out
 
     def _update(self):
         """Thread contínua de leitura de frames."""
         while self.running:
             if self.cap is not None and self.cap.isOpened():
                 ret, frame = self.cap.read()
+                if ret and frame is not None:
+                    h, w = frame.shape[:2]
+                    if (w, h) != (640, 480) and w > 640:
+                        frame = cv2.resize(frame, (640, 480), interpolation=cv2.INTER_AREA)
+                    if self.backend == cv2.CAP_MSMF and self._is_droidcam_blank_green(frame):
+                        frame = self._draw_droidcam_green_hint(frame)
                 with self.lock:
                     if ret and frame is not None:
                         self.ret = True
@@ -178,6 +273,63 @@ class CameraStream:
             except Exception:
                 pass
             self.cap = None
+
+
+def probe_available_cameras(
+    max_index: int = 5,
+    active_idx=None,
+    active_stream: "CameraStream" = None,
+    timeout: float = CAMERA_SCAN_TIMEOUT,
+):
+    """
+    Detecta câmeras físicas (DirectShow) e câmeras virtuais como DroidCam (Media Foundation / MSMF).
+    Retorna lista de tuplas: (index, label, backend).
+    """
+    cameras = []
+    for i in range(max_index):
+        if i == active_idx and active_stream is not None and not active_stream.is_dead:
+            ret, frame = active_stream.read()
+            if ret and frame is not None:
+                h, w = frame.shape[:2]
+                be = getattr(active_stream, "backend", cv2.CAP_DSHOW)
+                tag = " — Virtual/DroidCam" if be == cv2.CAP_MSMF else ""
+                cameras.append((i, f"Câmera {i}{tag} ({w}×{h})", be))
+                continue
+
+        found_for_idx = False
+        for be, suffix in ((cv2.CAP_DSHOW, ""), (cv2.CAP_MSMF, " — Virtual/DroidCam")):
+            if found_for_idx:
+                break
+            holder = [None]
+
+            def try_open(idx=i, backend=be):
+                try:
+                    c = cv2.VideoCapture(idx, backend)
+                    if c is not None and c.isOpened():
+                        for _ in range(5):
+                            ok, fr = c.read()
+                            if ok and fr is not None and fr.size > 0:
+                                holder[0] = (fr.shape[1], fr.shape[0])
+                                c.release()
+                                return
+                            time.sleep(0.02)
+                        c.release()
+                except Exception:
+                    pass
+                holder[0] = None
+
+            t = threading.Thread(target=try_open, daemon=True)
+            t.start()
+            t.join(timeout=timeout)
+            if t.is_alive():
+                continue
+
+            if holder[0] is not None:
+                w, h = holder[0]
+                cameras.append((i, f"Câmera {i}{suffix} ({w}×{h})", be))
+                found_for_idx = True
+
+    return cameras
 
 
 class SettingsWindow(ctk.CTkToplevel):
@@ -701,7 +853,7 @@ class CameraApp(ctk.CTk):
         self.hud_gesture_lbl.grid(row=0, column=0, padx=14, pady=(8, 2), sticky="w")
 
         self.hud_distance_lbl = ctk.CTkLabel(
-            self.hud_card, text="Distância E: — | Limiar τ: 0.15",
+            self.hud_card, text=f"Distância E: — | Limiar τ: {DEFAULT_THRESHOLD:.2f}",
             font=self.small_font, text_color=COLORS["text_secondary"]
         )
         self.hud_distance_lbl.grid(row=0, column=1, padx=14, pady=(8, 2), sticky="e")
@@ -722,7 +874,7 @@ class CameraApp(ctk.CTk):
 
         self.lbl_credits = ctk.CTkLabel(
             self.bottom_bar,
-            text="TCC UNIFEI — Reconhecimento de Gestos (RMSE + Cosseno + DTW)",
+            text="TCC UNIFEI — Reconhecimento de Gestos (RMSE + Cosseno)",
             font=self.small_font, text_color=COLORS["text_muted"]
         )
         self.lbl_credits.grid(row=0, column=0, padx=16, pady=4, sticky="w")
@@ -906,41 +1058,12 @@ class CameraApp(ctk.CTk):
         active_idx = self.current_camera_index
 
         def run_scan():
-            cameras = []
-            for i in range(5):
-                if i == active_idx and self.stream and not self.stream.is_dead:
-                    ret, frame = self.stream.read()
-                    if ret:
-                        h, w = frame.shape[:2]
-                        cameras.append((i, f"Câmera {i} ({w}×{h})"))
-                        continue
-
-                result = [None]
-
-                def try_open(idx=i):
-                    try:
-                        result[0] = cv2.VideoCapture(idx, cv2.CAP_DSHOW)
-                    except Exception:
-                        result[0] = None
-
-                t = threading.Thread(target=try_open, daemon=True)
-                t.start()
-                t.join(timeout=CAMERA_SCAN_TIMEOUT)
-                if t.is_alive():
-                    continue
-
-                cap = result[0]
-                if cap is not None and cap.isOpened():
-                    w = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
-                    h = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
-                    cameras.append((i, f"Câmera {i} ({w}×{h})"))
-                    cap.release()
-                elif cap is not None:
-                    try:
-                        cap.release()
-                    except Exception:
-                        pass
-
+            cameras = probe_available_cameras(
+                max_index=5,
+                active_idx=active_idx,
+                active_stream=self.stream,
+                timeout=CAMERA_SCAN_TIMEOUT,
+            )
             self.after(0, lambda: self.on_scan_complete(cameras))
 
         threading.Thread(target=run_scan, daemon=True).start()
@@ -955,15 +1078,19 @@ class CameraApp(ctk.CTk):
             self.camera_combo.set("Nenhuma câmera encontrada")
             return
 
-        names = [name for _, name in cameras]
+        names = [item[1] for item in cameras]
         self.camera_combo.configure(values=names)
 
         if self.current_camera_index is None:
-            self.camera_combo.set(names[0])
-            self.on_camera_select(names[0])
+            # Prioriza câmera física (DSHOW) na abertura inicial, mantendo DroidCam selecionável
+            default_item = next(
+                (item for item in cameras if item[2] == cv2.CAP_DSHOW), cameras[0]
+            )
+            self.camera_combo.set(default_item[1])
+            self.on_camera_select(default_item[1])
         else:
             curr_name = next(
-                (name for idx, name in cameras if idx == self.current_camera_index), None
+                (item[1] for item in cameras if item[0] == self.current_camera_index), None
             )
             if curr_name:
                 self.camera_combo.set(curr_name)
@@ -975,9 +1102,15 @@ class CameraApp(ctk.CTk):
         if self._is_switching_camera:
             return
 
-        selected_idx = next((idx for idx, name in self.camera_list if name == val), None)
-        if selected_idx is None:
+        val_str = (val or "").strip()
+        selected_item = next((item for item in self.camera_list if item[1] == val_str), None)
+        if selected_item is not None:
+            selected_idx, _, pref_be = selected_item
+        elif val_str.startswith(("http://", "https://", "rtsp://")):
+            selected_idx, pref_be = val_str, None
+        else:
             return
+
         if self.current_camera_index == selected_idx and self.stream is not None:
             return
 
@@ -991,7 +1124,7 @@ class CameraApp(ctk.CTk):
         def do_switch():
             if old_stream is not None:
                 old_stream.release()
-            new_stream = CameraStream(selected_idx)
+            new_stream = CameraStream(selected_idx, preferred_backend=pref_be)
             self.after(0, lambda: self._on_camera_switch_done(new_stream))
 
         threading.Thread(target=do_switch, daemon=True).start()
@@ -1030,7 +1163,7 @@ class CameraApp(ctk.CTk):
 
         self._reconnect_attempts += 1
         self._set_camera_status("reconnecting")
-        cam_name = next((name for idx, name in self.camera_list if idx == cam_idx), None)
+        cam_name = next((item[1] for item in self.camera_list if item[0] == cam_idx), None)
         if cam_name:
             self.current_camera_index = None
             self.after(CAMERA_RECONNECT_DELAY, lambda: self.on_camera_select(cam_name))

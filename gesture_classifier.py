@@ -1,13 +1,13 @@
 """
 Módulo de Classificação de Gestos por Similaridade de Landmarks e Módulo Temporal DTW.
 
-Alinhado com a Monografia V2 (Equação 2.3 e Listagem 3.2):
+Alinhado com a Monografia (Equação 2.3 e Listagem 3.2):
 - Métrica híbrida: E = 0.7 * RMSE(u, v) + 0.3 * (1.0 - CosineSimilarity(u, v))
-- Limiar padrão (threshold): tau = 0.15
+- Limiar padrão (threshold): tau = 0.25
 - Alinhamento temporal elástico via Dynamic Time Warping (DTW) em buffer circular
 - Suporte a múltiplas capturas de referência por gesto (best-of-N)
 - Dois modos configuráveis por dicionário:
-  - "dinamico": classificador geométrico TCC (RMSE + Cosseno + DTW) para qualquer gesto
+  - "dinamico": classificador geométrico TCC (RMSE + Cosseno) para qualquer gesto
   - "estrito": combina validação simbólica dos dedos/pinça com distância geométrica
 - Penalização inteligente por handedness incorreta e identificação única por label
 """
@@ -20,8 +20,8 @@ from typing import List, Optional
 import numpy as np
 
 
-# Limiar padrão de distância conforme Monografia V2 (tau = 0.15)
-DEFAULT_THRESHOLD = 0.15
+# Limiar padrão de distância utilizado nos ensaios (tau = 0.25)
+DEFAULT_THRESHOLD = 0.25
 
 # Pesos da métrica híbrida conforme Equação 2.3 e Listagem 3.2 da Monografia V2
 WEIGHT_RMSE = 0.7

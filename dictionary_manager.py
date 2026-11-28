@@ -12,7 +12,7 @@ import shutil
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DICTIONARIES_DIR = os.path.join(BASE_DIR, "dicionarios")
 
-DEFAULT_THRESHOLD = 0.15
+DEFAULT_THRESHOLD = 0.25
 DEFAULT_MODE = "dinamico"
 
 # Ações prontas amigáveis para facilitar o cadastro sem digitar código Python

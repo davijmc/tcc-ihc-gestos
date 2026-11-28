@@ -142,9 +142,9 @@ pinch_code = rec_stub.get_gesture_name(make_pinch_hand(), "Right")
 assert pinch_code == "PINCH", f"Esperado PINCH, obteve {pinch_code}"
 print("  PINCH detectado corretamente ✓")
 
-# [7] Função de confiança com limiar padrão 0.15
-print("\n[7] Conversão distância -> confiança (tau=0.15)")
-assert DEFAULT_THRESHOLD == 0.15
+# [7] Função de confiança com limiar padrão 0.25
+print("\n[7] Conversão distância -> confiança (tau=0.25)")
+assert DEFAULT_THRESHOLD == 0.25
 assert distance_to_confidence(0.0) == 1.0
 assert distance_to_confidence(DEFAULT_THRESHOLD) == 0.0
 assert distance_to_confidence(DEFAULT_THRESHOLD * 2) == 0.0
@@ -243,7 +243,7 @@ try:
                            label="Avançar Slide")
     dm.save_dictionary(d)
     loaded = dm.load_dictionary("MeuDicionario")
-    assert loaded["threshold"] == 0.15
+    assert loaded["threshold"] == 0.25
     assert loaded["mode"] == "dinamico"
     assert len(loaded["gestures"]) == 1
     assert "reference_landmarks" in loaded["gestures"][0]

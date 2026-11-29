@@ -27,6 +27,7 @@ import dictionary_manager as dm
 from dictionary_runner import (
     DEFAULT_BAUD_RATE,
     DEFAULT_COOLDOWN,
+    DEFAULT_DWELL_TIME,
     DictionaryRunner,
     list_serial_ports,
 )
@@ -479,6 +480,7 @@ class CameraApp(ctk.CTk):
         self.current_dict_data = None
         self.preview_classifier = None
         self.current_threshold = DEFAULT_THRESHOLD
+        self.current_dwell_time = DEFAULT_DWELL_TIME
         self.current_cooldown = DEFAULT_COOLDOWN
 
         self._is_switching_camera = False
@@ -686,18 +688,39 @@ class CameraApp(ctk.CTk):
         self.lbl_threshold_val.grid(row=0, column=1, sticky="e")
 
         self.slider_threshold = ctk.CTkSlider(
-            self.ctrl_card, from_=0.05, to=0.35, number_of_steps=30,
+            self.ctrl_card, from_=0.05, to=0.50, number_of_steps=45,
             command=self._on_threshold_change, progress_color=COLORS["accent_blue"]
         )
         self.slider_threshold.set(DEFAULT_THRESHOLD)
         self.slider_threshold.grid(row=2, column=0, padx=12, pady=(2, 8), sticky="ew")
 
+        # Slider Sustentação (Dwell Time anti-Midas Touch)
+        dw_hdr = ctk.CTkFrame(self.ctrl_card, fg_color="transparent")
+        dw_hdr.grid(row=3, column=0, padx=12, pady=(2, 0), sticky="ew")
+        dw_hdr.grid_columnconfigure(0, weight=1)
+        ctk.CTkLabel(
+            dw_hdr, text="Sustentação anti-Midas (Dwell):",
+            font=self.small_font, text_color=COLORS["text_secondary"]
+        ).grid(row=0, column=0, sticky="w")
+        self.lbl_dwell_val = ctk.CTkLabel(
+            dw_hdr, text=f"{DEFAULT_DWELL_TIME:.1f}s",
+            font=self.bold_font, text_color=COLORS["accent_yellow"]
+        )
+        self.lbl_dwell_val.grid(row=0, column=1, sticky="e")
+
+        self.slider_dwell = ctk.CTkSlider(
+            self.ctrl_card, from_=0.0, to=2.0, number_of_steps=20,
+            command=self._on_dwell_change, progress_color=COLORS["accent_yellow"]
+        )
+        self.slider_dwell.set(DEFAULT_DWELL_TIME)
+        self.slider_dwell.grid(row=4, column=0, padx=12, pady=(2, 8), sticky="ew")
+
         # Slider Cooldown
         cd_hdr = ctk.CTkFrame(self.ctrl_card, fg_color="transparent")
-        cd_hdr.grid(row=3, column=0, padx=12, pady=(2, 0), sticky="ew")
+        cd_hdr.grid(row=5, column=0, padx=12, pady=(2, 0), sticky="ew")
         cd_hdr.grid_columnconfigure(0, weight=1)
         ctk.CTkLabel(
-            cd_hdr, text="Cooldown anti-Midas Touch:",
+            cd_hdr, text="Cooldown pós-disparo:",
             font=self.small_font, text_color=COLORS["text_secondary"]
         ).grid(row=0, column=0, sticky="w")
         self.lbl_cooldown_val = ctk.CTkLabel(
@@ -711,7 +734,7 @@ class CameraApp(ctk.CTk):
             command=self._on_cooldown_change, progress_color=COLORS["accent_purple"]
         )
         self.slider_cooldown.set(DEFAULT_COOLDOWN)
-        self.slider_cooldown.grid(row=4, column=0, padx=12, pady=(2, 8), sticky="ew")
+        self.slider_cooldown.grid(row=6, column=0, padx=12, pady=(2, 8), sticky="ew")
 
         # Controles Seriais (mostrados só quando o dicionário possui comandos serial)
         self.serial_frame = ctk.CTkFrame(self.ctrl_card, fg_color="transparent")
@@ -745,7 +768,7 @@ class CameraApp(ctk.CTk):
             fg_color=COLORS["accent_green"], hover_color=COLORS["accent_green_hover"],
             font=self.bold_font, height=40, corner_radius=8
         )
-        self.btn_run.grid(row=6, column=0, padx=12, pady=(6, 12), sticky="ew")
+        self.btn_run.grid(row=8, column=0, padx=12, pady=(6, 12), sticky="ew")
 
         self.refresh_dictionary_list()
 
@@ -1005,6 +1028,12 @@ class CameraApp(ctk.CTk):
         if self.runner:
             self.runner.set_threshold(self.current_threshold)
 
+    def _on_dwell_change(self, val):
+        self.current_dwell_time = round(float(val), 1)
+        self.lbl_dwell_val.configure(text=f"{self.current_dwell_time:.1f}s")
+        if self.runner:
+            self.runner.set_dwell_time(self.current_dwell_time)
+
     def _on_cooldown_change(self, val):
         self.current_cooldown = round(float(val), 1)
         self.lbl_cooldown_val.configure(text=f"{self.current_cooldown:.1f}s")
@@ -1255,15 +1284,31 @@ class CameraApp(ctk.CTk):
 
         if detail and detail.get("match"):
             m = detail["match"]
-            self.hud_gesture_lbl.configure(
-                text=f"✓ Reconhecido: {m['label']} ({m['confidence']:.0%})",
-                text_color=COLORS["accent_green"]
+            dw = (
+                self.runner.get_dwell_status()
+                if (self.runner is not None and self.runner.running)
+                else None
             )
-            self.hud_distance_lbl.configure(
-                text=f"Distância E: {m['distance']:.3f} / τ {self.current_threshold:.2f}"
-            )
-            self.hud_conf_bar.set(max(0.05, m["confidence"]))
-            self.hud_conf_bar.configure(progress_color=COLORS["accent_green"])
+            if dw and dw["active"] and dw["required"] > 0.0 and dw["progress"] < 1.0 and dw["frames"] > 0:
+                self.hud_gesture_lbl.configure(
+                    text=f"⏳ Sustentando: {m['label']} ({dw['elapsed']:.1f}s / {dw['required']:.1f}s)",
+                    text_color=COLORS["accent_yellow"]
+                )
+                self.hud_distance_lbl.configure(
+                    text=f"Distância E: {m['distance']:.3f} / τ {self.current_threshold:.2f} | Conf {m['confidence']:.0%}"
+                )
+                self.hud_conf_bar.set(max(0.05, dw["progress"]))
+                self.hud_conf_bar.configure(progress_color=COLORS["accent_yellow"])
+            else:
+                self.hud_gesture_lbl.configure(
+                    text=f"✓ Reconhecido: {m['label']} ({m['confidence']:.0%})",
+                    text_color=COLORS["accent_green"]
+                )
+                self.hud_distance_lbl.configure(
+                    text=f"Distância E: {m['distance']:.3f} / τ {self.current_threshold:.2f}"
+                )
+                self.hud_conf_bar.set(max(0.05, m["confidence"]))
+                self.hud_conf_bar.configure(progress_color=COLORS["accent_green"])
         elif detail and detail.get("closest"):
             c = detail["closest"]
             dist = detail["best_distance"]
@@ -1331,16 +1376,16 @@ class CameraApp(ctk.CTk):
                                 if (runner_active and self.runner and self.runner._classifier)
                                 else self.preview_classifier
                             )
-                            detail = clf.classify_detailed(hands)
+                            detail = clf.classify_detailed(hands, min_confidence=0.2)
 
                         if self.show_landmarks:
                             match_for_draw = detail.get("match") if detail else None
                             self.gesture_recognizer.draw_landmarks(frame, recognition_match=match_for_draw)
 
-                        self._update_hud(hands, detail)
-
-                        if runner_active and hands:
+                        if runner_active:
                             self.runner.on_gesture_detected(hands)
+
+                        self._update_hud(hands, detail)
                     except Exception as e:
                         print(f"[AVISO] Reconhecimento: {e}")
 
@@ -1416,7 +1461,7 @@ class CameraApp(ctk.CTk):
 
         dict_thr = float(self.current_dict_data.get("threshold", DEFAULT_THRESHOLD))
         self.current_threshold = dict_thr
-        self.slider_threshold.set(max(0.05, min(0.35, dict_thr)))
+        self.slider_threshold.set(max(0.05, min(0.50, dict_thr)))
         self.lbl_threshold_val.configure(text=f"{self.current_threshold:.2f}")
 
         self.preview_classifier = GestureClassifier(
@@ -1444,7 +1489,7 @@ class CameraApp(ctk.CTk):
             ports = list_serial_ports() or ["Nenhuma"]
             self.serial_port_combo.configure(values=ports)
             self.serial_port_combo.set(ports[0])
-            self.serial_frame.grid(row=5, column=0, padx=12, pady=(4, 6), sticky="ew")
+            self.serial_frame.grid(row=7, column=0, padx=12, pady=(4, 6), sticky="ew")
         else:
             self.serial_frame.grid_forget()
 
@@ -1505,6 +1550,7 @@ class CameraApp(ctk.CTk):
             baud_rate=baud,
             threshold=self.current_threshold,
             cooldown=self.current_cooldown,
+            dwell_time=self.current_dwell_time,
         )
         self.runner.log_callback = self._on_runner_log
         if self.runner.start():

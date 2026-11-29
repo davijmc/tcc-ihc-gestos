@@ -1,0 +1,26 @@
+index,cenario,operador,gesto_esperado,gesto_identificado,resultado,tempo_inferencia_ms,tempo_classificacao_ms,tempo_pipeline_ms,tempo_acionamento_ms,distancia_e,confianca,limiar_tau,quadros_confirmacao,arquivo_print,timestamp
+1,B,Voluntario B1,Mão Aberta,Mão Aberta,true,21.71,0.287,22.91,153.11,0.011,0.9345,0.25,3,prints/001_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T18:47:55.033
+2,B,Voluntario B1,Punho Fechado,Punho Fechado,true,21.7,0.163,22.7,147.32,0.0246,0.8561,0.25,3,prints/002_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T18:47:58.455
+3,B,Voluntario B1,Indicador Apontando,Indicador Apontando,true,22.04,0.167,22.97,148.08,0.1247,0.355,0.25,3,prints/003_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T18:48:29.824
+4,B,Voluntario B1,Gesto de Paz / V,Gesto de Paz / V,true,21.7,0.162,22.65,149.14,0.089,0.517,0.25,3,prints/004_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T18:48:33.267
+5,B,Voluntario B1,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,22.24,0.164,23.33,150.05,0.0329,0.8091,0.25,3,prints/005_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T18:48:36.642
+6,B,Voluntario B1,Mão Aberta,Mão Aberta,true,23.66,0.168,24.59,150.83,0.024,0.8593,0.25,3,prints/006_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T18:48:40.003
+7,B,Voluntario B1,Punho Fechado,Punho Fechado,true,22.41,0.165,23.39,153.61,0.04,0.7697,0.25,3,prints/007_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T18:48:43.400
+8,B,Voluntario B1,Indicador Apontando,Indicador Apontando,true,22.18,0.167,23.18,150.19,0.1553,0.2332,0.25,3,prints/008_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T18:48:46.815
+9,B,Voluntario B1,Gesto de Paz / V,Gesto de Paz / V,true,21.7,0.163,22.67,149.31,0.1328,0.3212,0.25,3,prints/009_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T18:48:50.247
+10,B,Voluntario B1,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,23.83,0.162,24.83,151.19,0.046,0.7369,0.25,3,prints/010_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T18:48:53.678
+11,B,Voluntario B1,Mão Aberta,Mão Aberta,true,22.09,0.17,23.25,149.16,0.0128,0.9245,0.25,3,prints/011_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T18:48:57.091
+12,B,Voluntario B1,Punho Fechado,Punho Fechado,true,22.59,0.334,24.26,149.24,0.0402,0.7689,0.25,3,prints/012_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T18:49:00.471
+13,B,Voluntario B1,Indicador Apontando,Indicador Apontando,true,24.21,0.162,25.21,155.37,0.1086,0.4254,0.25,3,prints/013_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T18:49:03.894
+14,B,Voluntario B1,Gesto de Paz / V,Gesto de Paz / V,true,21.81,0.177,22.81,147.42,0.128,0.3408,0.25,3,prints/014_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T18:49:07.233
+15,B,Voluntario B1,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,23.14,0.161,24.25,152.07,0.0545,0.6915,0.25,3,prints/015_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T18:49:10.627
+16,B,Voluntario B1,Mão Aberta,Mão Aberta,true,23.26,0.164,24.22,152.91,0.0188,0.8894,0.25,3,prints/016_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T18:49:14.047
+17,B,Voluntario B1,Punho Fechado,Punho Fechado,true,22.15,0.168,23.19,148.27,0.0582,0.6721,0.25,3,prints/017_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T18:49:17.456
+18,B,Voluntario B1,Indicador Apontando,Indicador Apontando,true,21.78,0.359,22.96,150.74,0.1509,0.2495,0.25,3,prints/018_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T18:49:20.866
+19,B,Voluntario B1,Gesto de Paz / V,Gesto de Paz / V,true,21.54,0.165,22.5,149.49,0.1355,0.3098,0.25,3,prints/019_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T18:49:24.306
+20,B,Voluntario B1,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.99,0.168,22.94,149.68,0.0844,0.5392,0.25,3,prints/020_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T18:49:27.764
+21,B,Voluntario B1,Mão Aberta,Mão Aberta,true,22.47,0.162,23.46,148.15,0.0153,0.9099,0.25,3,prints/021_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T18:49:31.132
+22,B,Voluntario B1,Punho Fechado,Punho Fechado,true,24.31,0.163,25.28,154.48,0.0996,0.4668,0.25,3,prints/022_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T18:49:34.578
+23,B,Voluntario B1,Indicador Apontando,Indicador Apontando,true,21.53,0.162,22.52,311.38,0.1028,0.4516,0.25,3,prints/023_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T18:49:38.109
+24,B,Voluntario B1,Gesto de Paz / V,Gesto de Paz / V,true,21.96,0.167,23.02,149.51,0.119,0.3794,0.25,3,prints/024_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T18:49:41.511
+25,B,Voluntario B1,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,22.15,0.176,23.13,149.16,0.0976,0.476,0.25,3,prints/025_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T18:49:44.935

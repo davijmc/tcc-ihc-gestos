@@ -1,0 +1,18 @@
+RESUMO DO BENCHMARK — Cenário B — Penumbra e Luz Lateral
+Operador: Autor  |  Limiar τ = 0.25  |  Confirmação: 3 quadros
+--------------------------------------------------------------------------
+Tentativas: 253  |  Acertos (true): 249  |  Erros (false): 4
+TPR Global: 98.42%   |   IC 95% (Wilson): [96.01%; 99.38%]
+FPR Médio (conjunto fechado): 0.30%
+Latência Inferência MediaPipe : média 22.77 ms | DP 2.44 ms | p95 28.38 ms
+Latência Pipeline por Quadro  : média 23.79 ms | DP 2.53 ms | p95 29.45 ms
+Latência Acionamento (c/ 3q): média 165.48 ms | DP 127.27 ms | p95 168.36 ms
+--------------------------------------------------------------------------
+DESEMPENHO POR GESTO:
+  • Mão Aberta                | TP= 50/50  | TPR=100.00% [ 92.9%; 100.0%] | FP= 0 | Rej= 0 | FPR=0.00%
+  • Punho Fechado             | TP= 49/50  | TPR= 98.00% [ 89.5%;  99.7%] | FP= 0 | Rej= 1 | FPR=0.00%
+  • Indicador Apontando       | TP= 47/50  | TPR= 94.00% [ 83.8%;  97.9%] | FP= 0 | Rej= 0 | FPR=0.00%
+  • Gesto de Paz / V          | TP= 50/50  | TPR=100.00% [ 92.9%; 100.0%] | FP= 0 | Rej= 0 | FPR=0.00%
+  • Pinça Indicador-Polegar   | TP= 53/53  | TPR=100.00% [ 93.2%; 100.0%] | FP= 3 | Rej= 0 | FPR=1.50%
+--------------------------------------------------------------------------
+CSV: C:\TCC\GestureRecognition\tcc-ihc-gestos\benchmark_tcc\sessoes\Cenario_B_Autor_20261128_013145\resultados_Cenario_B_20261128_013145.csv

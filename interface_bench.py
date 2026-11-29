@@ -383,8 +383,9 @@ def render_annotated_bench_frame(
         tw_i = int(draw.textlength(idx_txt, font=f_bold_md))
         draw.text((w - tw_i - 12, 10), idx_txt, font=f_bold_md, fill=(226, 232, 240))
 
-    clean_hdr = _strip_non_bmp_and_dingbats(header_title)
-    draw.text((12, 36), clean_hdr[:72], font=f_bold_lg, fill=(248, 250, 252))
+    clean_hdr = _strip_non_bmp_and_dingbats(header_title)[:96]
+    hdr_font = f_bold_md if draw.textlength(clean_hdr, font=f_bold_lg) > (w - 24) else f_bold_lg
+    draw.text((12, 36), clean_hdr, font=hdr_font, fill=(248, 250, 252))
 
     # Se houver veredito da tentativa (TRUE / FALSE), desenha selo vetorial no canto do vídeo
     if result_bool is not None:
@@ -441,8 +442,10 @@ def render_annotated_bench_frame(
         f"Conf: {conf_str}  |  Inferência: {inference_ms:.1f} ms"
     )
 
-    draw.text((12, y0 + 12), line1[:88], font=f_bold_md, fill=(248, 250, 252))
-    draw.text((12, y0 + 41), line2[:96], font=f_reg_sm, fill=(203, 213, 225))
+    line1_txt = line1[:110]
+    line1_font = f_reg_sm if draw.textlength(line1_txt, font=f_bold_md) > (w - 24) else f_bold_md
+    draw.text((12, y0 + 12), line1_txt, font=line1_font, fill=(248, 250, 252))
+    draw.text((12, y0 + 41), line2[:108], font=f_reg_sm, fill=(203, 213, 225))
     return canvas
 
 
@@ -944,8 +947,8 @@ class BenchmarkApp(ctk.CTk):
         self.slider_tau = ctk.CTkSlider(
             card_cfg,
             from_=0.05,
-            to=0.45,
-            number_of_steps=40,
+            to=0.50,
+            number_of_steps=45,
             command=self._on_tau_slider,
             progress_color=COLORS["accent_blue"],
         )
@@ -1380,7 +1383,7 @@ class BenchmarkApp(ctk.CTk):
 
         if done == len(BENCH_GESTURES):
             self.lbl_learn_summary.configure(
-                text="✓ 5/5 prontos (opcional reaprender)", text_color=COLORS["accent_green"]
+                text="✓ 5/5 prontos", text_color=COLORS["accent_green"]
             )
         else:
             self.lbl_learn_summary.configure(
@@ -1676,6 +1679,8 @@ class BenchmarkApp(ctk.CTk):
                 self.btn_start_bench.configure(
                     text="⏸ Pausar [Espaço]", fg_color=COLORS["accent_yellow"]
                 )
+                if self._bench_phase == "FEEDBACK":
+                    self._bench_pos += 1
                 self._start_trial_prepare()
 
     def _read_and_validate_params(self) -> bool:

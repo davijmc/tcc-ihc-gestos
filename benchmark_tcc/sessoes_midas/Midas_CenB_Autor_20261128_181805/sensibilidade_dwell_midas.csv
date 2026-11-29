@@ -1,0 +1,7 @@
+dwell_time_s,disparos_sem_cooldown,disparos_com_cooldown,disparos_por_min_com_cooldown,reducao_vs_3q_cd_pct,reducao_vs_bruto_pct
+0.0,282,96,6.4,0.0,89.98
+0.25,87,54,3.6,43.75,94.36
+0.5,27,26,1.733,72.92,97.29
+0.75,9,9,0.6,90.62,99.06
+1.0,3,3,0.2,96.88,99.69
+1.5,0,0,0.0,100.0,100.0

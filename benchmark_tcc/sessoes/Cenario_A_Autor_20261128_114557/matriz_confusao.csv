@@ -1,0 +1,6 @@
+Classe Real \ Predita,Mão Aberta,Punho Fechado,Indicador Apontando,Gesto de Paz / V,Pinça Indicador-Polegar,REJEITADO,TP,FP,TN,TPR_%,FPR_fechado_%
+Mão Aberta,50,0,0,0,0,0,50,0,201,100.0,0.0
+Punho Fechado,0,50,0,0,0,0,50,0,201,100.0,0.0
+Indicador Apontando,0,0,51,0,0,0,51,0,200,100.0,0.0
+Gesto de Paz / V,0,0,0,50,0,0,50,0,201,100.0,0.0
+Pinça Indicador-Polegar,0,0,0,0,50,0,50,0,201,100.0,0.0

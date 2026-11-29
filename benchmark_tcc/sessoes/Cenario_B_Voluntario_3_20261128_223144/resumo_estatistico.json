@@ -1,0 +1,156 @@
+{
+  "cenario": "B",
+  "cenario_nome": "Cenário B — Penumbra e Luz Lateral",
+  "operador": "Voluntario 3",
+  "parametros": {
+    "threshold_tau": 0.25,
+    "min_confidence": 0.2,
+    "confirmation_frames": 3
+  },
+  "total_tentativas": 25,
+  "total_acertos": 25,
+  "total_erros": 0,
+  "tpr_global_pct": 100.0,
+  "ic95_wilson_global": [
+    86.68,
+    100.0
+  ],
+  "fpr_fechado_medio_pct": 0.0,
+  "latencia_inferencia": {
+    "mean_ms": 22.06,
+    "sd_ms": 0.88,
+    "p95_ms": 23.82,
+    "max_ms": 24.12,
+    "n": 25
+  },
+  "latencia_classificacao": {
+    "mean_ms": 0.17,
+    "sd_ms": 0.02,
+    "p95_ms": 0.19,
+    "max_ms": 0.27,
+    "n": 25
+  },
+  "latencia_pipeline_quadro": {
+    "mean_ms": 23.08,
+    "sd_ms": 0.96,
+    "p95_ms": 25.11,
+    "max_ms": 25.56,
+    "n": 25
+  },
+  "latencia_acionamento_confirmado": {
+    "mean_ms": 153.93,
+    "sd_ms": 15.8,
+    "p95_ms": 169.28,
+    "max_ms": 224.27,
+    "n": 25
+  },
+  "por_gesto": {
+    "Mão Aberta": {
+      "N": 5,
+      "TP": 5,
+      "FP": 0,
+      "TN": 20,
+      "REJEITADO": 0,
+      "TPR_pct": 100.0,
+      "FPR_fechado_pct": 0.0,
+      "IC95_Wilson": [
+        56.55,
+        100.0
+      ]
+    },
+    "Punho Fechado": {
+      "N": 5,
+      "TP": 5,
+      "FP": 0,
+      "TN": 20,
+      "REJEITADO": 0,
+      "TPR_pct": 100.0,
+      "FPR_fechado_pct": 0.0,
+      "IC95_Wilson": [
+        56.55,
+        100.0
+      ]
+    },
+    "Indicador Apontando": {
+      "N": 5,
+      "TP": 5,
+      "FP": 0,
+      "TN": 20,
+      "REJEITADO": 0,
+      "TPR_pct": 100.0,
+      "FPR_fechado_pct": 0.0,
+      "IC95_Wilson": [
+        56.55,
+        100.0
+      ]
+    },
+    "Gesto de Paz / V": {
+      "N": 5,
+      "TP": 5,
+      "FP": 0,
+      "TN": 20,
+      "REJEITADO": 0,
+      "TPR_pct": 100.0,
+      "FPR_fechado_pct": 0.0,
+      "IC95_Wilson": [
+        56.55,
+        100.0
+      ]
+    },
+    "Pinça Indicador-Polegar": {
+      "N": 5,
+      "TP": 5,
+      "FP": 0,
+      "TN": 20,
+      "REJEITADO": 0,
+      "TPR_pct": 100.0,
+      "FPR_fechado_pct": 0.0,
+      "IC95_Wilson": [
+        56.55,
+        100.0
+      ]
+    }
+  },
+  "matriz_confusao": {
+    "Mão Aberta": {
+      "Mão Aberta": 5,
+      "Punho Fechado": 0,
+      "Indicador Apontando": 0,
+      "Gesto de Paz / V": 0,
+      "Pinça Indicador-Polegar": 0,
+      "REJEITADO": 0
+    },
+    "Punho Fechado": {
+      "Mão Aberta": 0,
+      "Punho Fechado": 5,
+      "Indicador Apontando": 0,
+      "Gesto de Paz / V": 0,
+      "Pinça Indicador-Polegar": 0,
+      "REJEITADO": 0
+    },
+    "Indicador Apontando": {
+      "Mão Aberta": 0,
+      "Punho Fechado": 0,
+      "Indicador Apontando": 5,
+      "Gesto de Paz / V": 0,
+      "Pinça Indicador-Polegar": 0,
+      "REJEITADO": 0
+    },
+    "Gesto de Paz / V": {
+      "Mão Aberta": 0,
+      "Punho Fechado": 0,
+      "Indicador Apontando": 0,
+      "Gesto de Paz / V": 5,
+      "Pinça Indicador-Polegar": 0,
+      "REJEITADO": 0
+    },
+    "Pinça Indicador-Polegar": {
+      "Mão Aberta": 0,
+      "Punho Fechado": 0,
+      "Indicador Apontando": 0,
+      "Gesto de Paz / V": 0,
+      "Pinça Indicador-Polegar": 5,
+      "REJEITADO": 0
+    }
+  }
+}

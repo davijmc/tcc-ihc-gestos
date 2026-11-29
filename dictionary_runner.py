@@ -4,10 +4,10 @@ Executa comandos seriais (UART / ESP32-S3) ou simulação de periféricos (PyAut
 
 Melhorias alinhadas à Monografia V2 (Seção 2.5.3, Seção 3.3.5 e Seção 4.4.2):
 - Execução segura via parser AST sem usar exec()
-- Mitigação do efeito Midas Touch em 3 camadas:
-  1) Limiar geométrico estrito (threshold)
-  2) Sustentação temporal mínima (confirmation_frames consecutivos)
-  3) Cooldown timer configurável (padrão 1.0 s)
+- Mitigação do efeito Midas Touch em camadas:
+  1) Limiar geométrico estrito (threshold) + confiança mínima
+  2) Sustentação temporal mínima por quadros consecutivos (confirmation_frames) e tempo contínuo (dwell_time, padrão 1.0 s)
+  3) Cooldown timer configurável (padrão 1.0 s) com reinício do ciclo de sustentação após disparo
 - Baud rate padrão de 115200 bps para comunicação UART com ESP32-S3
 """
 import ast
@@ -39,6 +39,7 @@ ALLOWED_PYAUTOGUI_FUNCTIONS = {
 }
 
 DEFAULT_COOLDOWN = 1.0
+DEFAULT_DWELL_TIME = 1.0
 DEFAULT_BAUD_RATE = 115200
 DEFAULT_CONFIRMATION_FRAMES = 3
 
@@ -105,7 +106,8 @@ class DictionaryRunner:
                  baud_rate: int = DEFAULT_BAUD_RATE,
                  threshold: float = None, min_confidence: float = 0.2,
                  cooldown: float = DEFAULT_COOLDOWN,
-                 confirmation_frames: int = DEFAULT_CONFIRMATION_FRAMES):
+                 confirmation_frames: int = DEFAULT_CONFIRMATION_FRAMES,
+                 dwell_time: float = DEFAULT_DWELL_TIME):
         self.dict_data = dict_data or {}
         self.running = False
         self.serial_conn = None
@@ -118,16 +120,25 @@ class DictionaryRunner:
         self.min_confidence = float(min_confidence)
         self.cooldown = max(0.1, float(cooldown))
         self.confirmation_frames = max(1, int(confirmation_frames))
+        self.dwell_time = max(0.0, float(dwell_time))
 
         self.log = []
         self.log_callback = None
         self.last_gesture = None
         self.last_command_time = 0.0
         self._pending_gesture_id = None
+        self._pending_label = ""
         self._pending_frames = 0
+        self._pending_start_time = None
         self._last_unmatched_name = None
         self._classifier = None
         self._lock = threading.Lock()
+
+    def _reset_pending(self):
+        self._pending_gesture_id = None
+        self._pending_label = ""
+        self._pending_frames = 0
+        self._pending_start_time = None
 
     def start(self) -> bool:
         """Inicia o runner e abre conexão serial se necessário."""
@@ -152,8 +163,7 @@ class DictionaryRunner:
                 return False
 
         self.running = True
-        self._pending_gesture_id = None
-        self._pending_frames = 0
+        self._reset_pending()
 
         n_gestures = len(self.dict_data.get("gestures", []))
         n_with_lms = sum(
@@ -168,14 +178,15 @@ class DictionaryRunner:
         self._log(f"▶ Reconhecimento iniciado — {n_gestures} gestos ({n_with_lms} com landmarks)")
         self._log(f"  Vocabulário: {gesture_names}")
         self._log(
-            f"  Limiar τ={self.threshold:.2f} | Cooldown={self.cooldown:.1f}s | "
-            f"Sustentação={self.confirmation_frames} frames"
+            f"  Limiar τ={self.threshold:.2f} | Dwell={self.dwell_time:.1f}s ({self.confirmation_frames}q) | "
+            f"Cooldown={self.cooldown:.1f}s"
         )
         return True
 
     def stop(self):
         """Para o runner e encerra porta serial se aberta."""
         self.running = False
+        self._reset_pending()
         if self.serial_conn and self.serial_conn.is_open:
             try:
                 self.serial_conn.close()
@@ -194,30 +205,60 @@ class DictionaryRunner:
         """Atualiza o intervalo de cooldown (s) em tempo de execução."""
         self.cooldown = max(0.1, float(cooldown))
 
-    def on_gesture_detected(self, hands_info):
+    def set_dwell_time(self, dwell_time: float):
+        """Atualiza o tempo mínimo de sustentação contínua (Dwell Time, em s)."""
+        self.dwell_time = max(0.0, float(dwell_time))
+
+    def get_dwell_status(self, now: float = None) -> Dict[str, Any]:
+        """Retorna o estado atual da sustentação (para feedback visual no HUD)."""
+        now_t = time.time() if now is None else float(now)
+        with self._lock:
+            if not self.running or not self._pending_gesture_id or self._pending_start_time is None:
+                return {
+                    "active": False,
+                    "label": "",
+                    "elapsed": 0.0,
+                    "required": self.dwell_time,
+                    "progress": 0.0,
+                    "frames": 0,
+                }
+            elapsed = max(0.0, now_t - self._pending_start_time)
+            prog = (
+                min(1.0, elapsed / self.dwell_time)
+                if self.dwell_time > 0.0
+                else min(1.0, self._pending_frames / max(1, self.confirmation_frames))
+            )
+            return {
+                "active": True,
+                "label": self._pending_label or str(self._pending_gesture_id),
+                "elapsed": elapsed,
+                "required": self.dwell_time,
+                "progress": prog,
+                "frames": self._pending_frames,
+            }
+
+    def on_gesture_detected(self, hands_info, now: float = None):
         """Recebe as mãos detectadas a cada frame de forma thread-safe."""
         if not self.running:
             return
         with self._lock:
-            self._process_gesture(hands_info)
+            self._process_gesture(hands_info, now=now)
 
-    def _process_gesture(self, hands_info):
-        """Classifica o gesto, aplica sustentação temporal + cooldown e despacha."""
-        now = time.time()
+    def _process_gesture(self, hands_info, now: float = None):
+        """Classifica o gesto, aplica sustentação temporal (quadros + Dwell Time) + cooldown e despacha."""
+        now_t = time.time() if now is None else float(now)
 
         if isinstance(hands_info, str):
-            self._on_gesture_by_name(hands_info, now)
+            self._on_gesture_by_name(hands_info, now_t)
             return
 
         if not hands_info or not self._classifier:
-            self._pending_gesture_id = None
-            self._pending_frames = 0
+            self._reset_pending()
             return
 
         result = self._classifier.classify(hands_info, min_confidence=self.min_confidence)
         if result is None:
-            self._pending_gesture_id = None
-            self._pending_frames = 0
+            self._reset_pending()
             sym_name = hands_info[0].get("gesture_pt") or hands_info[0].get("gesture", "?")
             if sym_name != self._last_unmatched_name:
                 self._last_unmatched_name = sym_name
@@ -227,14 +268,21 @@ class DictionaryRunner:
         self._last_unmatched_name = None
         gesture_id = result.get("id") or result.get("label") or result["gesture_name"]
 
-        # Sustentação temporal (anti-Midas Touch)
+        # Sustentação temporal anti-Midas Touch (quadros consecutivos + Dwell Time contínuo)
         if gesture_id == self._pending_gesture_id:
             self._pending_frames += 1
+            if self._pending_start_time is None:
+                self._pending_start_time = now_t
         else:
             self._pending_gesture_id = gesture_id
+            self._pending_label = result.get("label", gesture_id)
             self._pending_frames = 1
+            self._pending_start_time = now_t
 
         if self._pending_frames < self.confirmation_frames:
+            return
+
+        if self.dwell_time > 0.0 and (now_t - self._pending_start_time) < (self.dwell_time - 1e-6):
             return
 
         action_data = {
@@ -244,7 +292,11 @@ class DictionaryRunner:
             "confidence": result["confidence"],
             "distance": result["distance"],
         }
-        self.dispatch_gesture(gesture_id, action_data, now=now)
+        dispatched = self.dispatch_gesture(gesture_id, action_data, now=now_t)
+        if dispatched and self.dwell_time > 0.0:
+            # Reinicia a contagem após disparar: exige novo ciclo completo de Dwell Time para repetir
+            self._pending_frames = 0
+            self._pending_start_time = now_t
 
     def dispatch_gesture(self, gesture_id: str, action_data: Dict[str, Any],
                          now: float = None) -> bool:
@@ -254,7 +306,7 @@ class DictionaryRunner:
         """
         current_time = time.time() if now is None else now
         if (gesture_id == self.last_gesture and
-                (current_time - self.last_command_time) < self.cooldown):
+                (current_time - self.last_command_time) < (self.cooldown - 1e-6)):
             return False
 
         self.last_gesture = gesture_id

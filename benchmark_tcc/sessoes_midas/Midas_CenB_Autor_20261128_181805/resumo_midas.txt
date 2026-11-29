@@ -1,0 +1,45 @@
+RELATÓRIO DE CONJUNTO ABERTO (MIDAS TOUCH) — Cenário B — Escritório / Luz Lateral
+Operador: Autor | τ = 0.25 | Conf >= 0.20 | Dwell = 1.0 s (3q) | Cooldown = 1.0 s
+==========================================================================================
+1. DENOMINADORES DE AMOSTRAGEM (AUDITORIA DE QUADROS):
+   • Duração efetiva monitorada : 900.0 s (15.00 min) | FPS efetivo médio: 10.61
+   • Quadros totais avaliados   : 9548 quadros
+   • Quadros com mão detectada  : 8989 quadros (94.15% do tempo)
+   • Latência MediaPipe / Pipe  : 30.67 ms (p95 40.35 ms) / 32.06 ms (p95 41.99 ms)
+------------------------------------------------------------------------------------------
+2. ABLAÇÃO SIMULTÂNEA DAS SALVAGUARDAS TEMPORAIS (SOBRE OS MESMOS QUADROS):
+   • R1 — Sem trava temporal (1q, 0,0s, s/ CD)      :   958 quadros (63.86/min) | 495 episódios | FPR_mão = 10.657%
+   • R2 — Estabilização curta (3q, s/ cooldown)     :   282 disparos (18.80/min) | 98 episódios
+   • R3 — Estabilização curta (3q + CD 1.0 s)        :    96 disparos (6.40/min)
+   • R4 — Dwell Moderado (0,5 s + 3q + CD 1.0 s)     :    26 disparos (1.73/min) | Redução vs R3: 72.92%
+   • R5 — Pipeline Completo (Dwell 1.0 s + CD 1.0 s)  :     3 disparos (0.200/min) | Redução vs R2: 98.94% | vs R3: 96.88%
+------------------------------------------------------------------------------------------
+3. DISTRIBUIÇÃO POR FASE DE ATIVIDADE COTIDIANA:
+   • Fase 1/4: Conversação        |  269.9s | Mão= 2635/2889  ( 91.2%) | R2(3q)= 109 | R3(3q+CD)= 56 | R4(0,5s)= 6 | R5(1.0s+CD)= 0
+   • Fase 2/4: Teclado e Mouse    |  270.0s | Mão= 2706/2741  ( 98.7%) | R2(3q)=   0 | R3(3q+CD)=  0 | R4(0,5s)= 0 | R5(1.0s+CD)= 0
+   • Fase 3/4: Gestos Incidentais |  179.9s | Mão= 1771/1911  ( 92.7%) | R2(3q)= 173 | R3(3q+CD)= 40 | R4(0,5s)=20 | R5(1.0s+CD)= 3
+   • Fase 4/4: Repouso na Bancada |  180.1s | Mão= 1877/2007  ( 93.5%) | R2(3q)=   0 | R3(3q+CD)=  0 | R4(0,5s)= 0 | R5(1.0s+CD)= 0
+------------------------------------------------------------------------------------------
+4. FALSOS DISPAROS POR GESTO DO DICIONÁRIO:
+   • Mão Aberta                | R1(1q)= 117 | R2(3q s/CD)=  55 | R3(3q+CD)= 13 | R4(0,5s)= 8 | R5(1.0s+CD)= 0
+   • Punho Fechado             | R1(1q)=  81 | R2(3q s/CD)=  31 | R3(3q+CD)= 10 | R4(0,5s)= 4 | R5(1.0s+CD)= 0
+   • Indicador Apontando       | R1(1q)= 160 | R2(3q s/CD)=  17 | R3(3q+CD)= 11 | R4(0,5s)= 1 | R5(1.0s+CD)= 0
+   • Gesto de Paz / V          | R1(1q)= 353 | R2(3q s/CD)=  93 | R3(3q+CD)= 37 | R4(0,5s)= 7 | R5(1.0s+CD)= 0
+   • Pinça Indicador-Polegar   | R1(1q)= 247 | R2(3q s/CD)=  86 | R3(3q+CD)= 25 | R4(0,5s)= 6 | R5(1.0s+CD)= 3
+------------------------------------------------------------------------------------------
+5. CURVA DE SENSIBILIDADE DO DWELL TIME (MESMO VÍDEO):
+   • Dwell = 0.00 s | Sem CD=  282 | Com CD (1.0s)=  96 (6.400/min) | Redução vs 3q+CD: 0.00%
+   • Dwell = 0.25 s | Sem CD=   87 | Com CD (1.0s)=  54 (3.600/min) | Redução vs 3q+CD: 43.75%
+   • Dwell = 0.50 s | Sem CD=   27 | Com CD (1.0s)=  26 (1.733/min) | Redução vs 3q+CD: 72.92%
+   • Dwell = 0.75 s | Sem CD=    9 | Com CD (1.0s)=   9 (0.600/min) | Redução vs 3q+CD: 90.62%
+   • Dwell = 1.00 s | Sem CD=    3 | Com CD (1.0s)=   3 (0.200/min) | Redução vs 3q+CD: 96.88%
+   • Dwell = 1.50 s | Sem CD=    0 | Com CD (1.0s)=   0 (0.000/min) | Redução vs 3q+CD: 100.00%
+------------------------------------------------------------------------------------------
+6. CURVA DE SENSIBILIDADE DO LIMIAR τ (MESMO VÍDEO):
+   • τ = 0.15 | FPR_mão= 1.068% | R3(3q+CD)=   7 | R4(0,5s)=  1 | R5(1.0s+CD)=  0 (0.000/min)
+   • τ = 0.20 | FPR_mão= 4.227% | R3(3q+CD)=  30 | R4(0,5s)=  8 | R5(1.0s+CD)=  0 (0.000/min)
+   • τ = 0.25 | FPR_mão=10.657% | R3(3q+CD)=  96 | R4(0,5s)= 26 | R5(1.0s+CD)=  3 (0.200/min)
+   • τ = 0.30 | FPR_mão=20.469% | R3(3q+CD)= 190 | R4(0,5s)= 65 | R5(1.0s+CD)= 23 (1.533/min)
+   • τ = 0.35 | FPR_mão=30.048% | R3(3q+CD)= 303 | R4(0,5s)=109 | R5(1.0s+CD)= 49 (3.267/min)
+==========================================================================================
+Pasta da sessão: C:\TCC\GestureRecognition\tcc-ihc-gestos\benchmark_tcc\sessoes_midas\Midas_CenB_Autor_20261128_181805

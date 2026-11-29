@@ -1,0 +1,18 @@
+RESUMO DO BENCHMARK — Cenário C — Adverso e Complexo
+Operador: Autor  |  Limiar τ = 0.25  |  Confirmação: 3 quadros
+--------------------------------------------------------------------------
+Tentativas: 250  |  Acertos (true): 243  |  Erros (false): 7
+TPR Global: 97.20%   |   IC 95% (Wilson): [94.33%; 98.64%]
+FPR Médio (conjunto fechado): 0.10%
+Latência Inferência MediaPipe : média 24.67 ms | DP 3.29 ms | p95 30.18 ms
+Latência Pipeline por Quadro  : média 25.79 ms | DP 3.44 ms | p95 31.44 ms
+Latência Acionamento (c/ 3q): média 292.80 ms | DP 371.28 ms | p95 1241.97 ms
+--------------------------------------------------------------------------
+DESEMPENHO POR GESTO:
+  • Mão Aberta                | TP= 50/50  | TPR=100.00% [ 92.9%; 100.0%] | FP= 0 | Rej= 0 | FPR=0.00%
+  • Punho Fechado             | TP= 48/50  | TPR= 96.00% [ 86.5%;  98.9%] | FP= 0 | Rej= 2 | FPR=0.00%
+  • Indicador Apontando       | TP= 46/50  | TPR= 92.00% [ 81.2%;  96.8%] | FP= 0 | Rej= 3 | FPR=0.00%
+  • Gesto de Paz / V          | TP= 50/50  | TPR=100.00% [ 92.9%; 100.0%] | FP= 0 | Rej= 0 | FPR=0.00%
+  • Pinça Indicador-Polegar   | TP= 49/50  | TPR= 98.00% [ 89.5%;  99.7%] | FP= 1 | Rej= 1 | FPR=0.50%
+--------------------------------------------------------------------------
+CSV: C:\TCC\GestureRecognition\tcc-ihc-gestos\benchmark_tcc\sessoes\Cenario_C_Autor_20261128_020511\resultados_Cenario_C_20261128_020511.csv

@@ -1,0 +1,6 @@
+limiar_tau,FPR_aberto_bruto_mao_pct,R1_quadros_1q_bruto,R3_disparos_3q_cd,R4_disparos_dwell05_cd,R5_disparos_completo_dwell_cd,R5_disparos_por_min
+0.15,1.068,96,7,1,0,0.0
+0.2,4.227,380,30,8,0,0.0
+0.25,10.657,958,96,26,3,0.2
+0.3,20.469,1840,190,65,23,1.533
+0.35,30.048,2701,303,109,49,3.267

@@ -1,0 +1,285 @@
+{
+  "cenario": "B",
+  "cenario_nome": "Cenário B — Escritório / Luz Lateral",
+  "operador": "Autor",
+  "parametros": {
+    "threshold_tau": 0.25,
+    "min_confidence": 0.2,
+    "confirmation_frames": 3,
+    "dwell_time_s": 1.0,
+    "cooldown_s": 1.0,
+    "duracao_planejada_s": 900.0
+  },
+  "denominadores": {
+    "duracao_efetiva_s": 900.04,
+    "duracao_efetiva_min": 15.001,
+    "quadros_totais": 9548,
+    "quadros_com_mao": 8989,
+    "presenca_mao_pct": 94.15,
+    "fps_efetivo_medio": 10.61
+  },
+  "ablacao_salvaguardas": {
+    "R1_bruto_1q_sem_cooldown": {
+      "disparos_quadros": 958,
+      "disparos_por_min": 63.864,
+      "episodios_entrada": 495,
+      "fpr_sobre_quadros_mao_pct": 10.657,
+      "ic95_wilson_quadros_mao_pct": [
+        10.036,
+        11.312
+      ],
+      "fpr_sobre_quadros_totais_pct": 10.034
+    },
+    "R2_estabilizacao_3q_sem_cooldown": {
+      "disparos": 282,
+      "disparos_por_min": 18.799,
+      "episodios_3q": 98
+    },
+    "R3_estabilizacao_3q_com_cooldown": {
+      "disparos": 96,
+      "disparos_por_min": 6.4
+    },
+    "R4_dwell_05s_com_cooldown": {
+      "disparos": 26,
+      "disparos_por_min": 1.733,
+      "reducao_vs_R3_3q_cd_pct": 72.92
+    },
+    "R5_completo_dwell_com_cooldown": {
+      "dwell_time_s": 1.0,
+      "disparos": 3,
+      "disparos_por_min": 0.2,
+      "reducao_vs_R1_bruto_pct": 99.69,
+      "reducao_vs_R2_3q_sem_cd_pct": 98.94,
+      "reducao_vs_R3_3q_cd_pct": 96.88
+    }
+  },
+  "latencia_inferencia": {
+    "mean_ms": 30.67,
+    "median_ms": 32.28,
+    "sd_ms": 6.63,
+    "p95_ms": 40.35,
+    "max_ms": 59.69,
+    "n": 9548
+  },
+  "latencia_classificacao": {
+    "mean_ms": 0.19,
+    "median_ms": 0.17,
+    "sd_ms": 0.05,
+    "p95_ms": 0.29,
+    "max_ms": 0.94,
+    "n": 8989
+  },
+  "latencia_pipeline_quadro": {
+    "mean_ms": 32.06,
+    "median_ms": 33.81,
+    "sd_ms": 6.92,
+    "p95_ms": 41.99,
+    "max_ms": 61.48,
+    "n": 9548
+  },
+  "por_gesto": {
+    "Mão Aberta": {
+      "R1_quadros_1q_bruto": 117,
+      "R1_episodios_1q": 42,
+      "R2_disparos_3q_sem_cd": 55,
+      "R3_disparos_3q_cd": 13,
+      "R4_disparos_dwell05_cd": 8,
+      "R5_disparos_completo_dwell_cd": 0
+    },
+    "Punho Fechado": {
+      "R1_quadros_1q_bruto": 81,
+      "R1_episodios_1q": 32,
+      "R2_disparos_3q_sem_cd": 31,
+      "R3_disparos_3q_cd": 10,
+      "R4_disparos_dwell05_cd": 4,
+      "R5_disparos_completo_dwell_cd": 0
+    },
+    "Indicador Apontando": {
+      "R1_quadros_1q_bruto": 160,
+      "R1_episodios_1q": 120,
+      "R2_disparos_3q_sem_cd": 17,
+      "R3_disparos_3q_cd": 11,
+      "R4_disparos_dwell05_cd": 1,
+      "R5_disparos_completo_dwell_cd": 0
+    },
+    "Gesto de Paz / V": {
+      "R1_quadros_1q_bruto": 353,
+      "R1_episodios_1q": 181,
+      "R2_disparos_3q_sem_cd": 93,
+      "R3_disparos_3q_cd": 37,
+      "R4_disparos_dwell05_cd": 7,
+      "R5_disparos_completo_dwell_cd": 0
+    },
+    "Pinça Indicador-Polegar": {
+      "R1_quadros_1q_bruto": 247,
+      "R1_episodios_1q": 120,
+      "R2_disparos_3q_sem_cd": 86,
+      "R3_disparos_3q_cd": 25,
+      "R4_disparos_dwell05_cd": 6,
+      "R5_disparos_completo_dwell_cd": 3
+    }
+  },
+  "por_fase": [
+    {
+      "fase_codigo": "F1_CONVERSACAO",
+      "fase_nome": "Fase 1/4: Conversação",
+      "duracao_s": 269.94,
+      "quadros_totais": 2889,
+      "quadros_com_mao": 2635,
+      "presenca_mao_pct": 91.21,
+      "R1_quadros_1q_bruto": 616,
+      "R1_episodios_1q": 386,
+      "R2_disparos_3q_sem_cd": 109,
+      "R3_disparos_3q_cd": 56,
+      "R4_disparos_dwell05_cd": 6,
+      "R5_disparos_completo_dwell_cd": 0,
+      "R5_disparos_por_min": 0.0,
+      "FPR_aberto_bruto_mao_pct": 23.378
+    },
+    {
+      "fase_codigo": "F2_DIGITACAO_MOUSE",
+      "fase_nome": "Fase 2/4: Teclado e Mouse",
+      "duracao_s": 270.04,
+      "quadros_totais": 2741,
+      "quadros_com_mao": 2706,
+      "presenca_mao_pct": 98.72,
+      "R1_quadros_1q_bruto": 3,
+      "R1_episodios_1q": 3,
+      "R2_disparos_3q_sem_cd": 0,
+      "R3_disparos_3q_cd": 0,
+      "R4_disparos_dwell05_cd": 0,
+      "R5_disparos_completo_dwell_cd": 0,
+      "R5_disparos_por_min": 0.0,
+      "FPR_aberto_bruto_mao_pct": 0.111
+    },
+    {
+      "fase_codigo": "F3_MOVIMENTOS_COTIDIANOS",
+      "fase_nome": "Fase 3/4: Gestos Incidentais",
+      "duracao_s": 179.94,
+      "quadros_totais": 1911,
+      "quadros_com_mao": 1771,
+      "presenca_mao_pct": 92.67,
+      "R1_quadros_1q_bruto": 339,
+      "R1_episodios_1q": 106,
+      "R2_disparos_3q_sem_cd": 173,
+      "R3_disparos_3q_cd": 40,
+      "R4_disparos_dwell05_cd": 20,
+      "R5_disparos_completo_dwell_cd": 3,
+      "R5_disparos_por_min": 1.0,
+      "FPR_aberto_bruto_mao_pct": 19.142
+    },
+    {
+      "fase_codigo": "F4_REPOUSO_ATIVO",
+      "fase_nome": "Fase 4/4: Repouso na Bancada",
+      "duracao_s": 180.12,
+      "quadros_totais": 2007,
+      "quadros_com_mao": 1877,
+      "presenca_mao_pct": 93.52,
+      "R1_quadros_1q_bruto": 0,
+      "R1_episodios_1q": 0,
+      "R2_disparos_3q_sem_cd": 0,
+      "R3_disparos_3q_cd": 0,
+      "R4_disparos_dwell05_cd": 0,
+      "R5_disparos_completo_dwell_cd": 0,
+      "R5_disparos_por_min": 0.0,
+      "FPR_aberto_bruto_mao_pct": 0.0
+    }
+  ],
+  "sensibilidade_dwell": [
+    {
+      "dwell_time_s": 0.0,
+      "disparos_sem_cooldown": 282,
+      "disparos_com_cooldown": 96,
+      "disparos_por_min_com_cooldown": 6.4,
+      "reducao_vs_3q_cd_pct": 0.0,
+      "reducao_vs_bruto_pct": 89.98
+    },
+    {
+      "dwell_time_s": 0.25,
+      "disparos_sem_cooldown": 87,
+      "disparos_com_cooldown": 54,
+      "disparos_por_min_com_cooldown": 3.6,
+      "reducao_vs_3q_cd_pct": 43.75,
+      "reducao_vs_bruto_pct": 94.36
+    },
+    {
+      "dwell_time_s": 0.5,
+      "disparos_sem_cooldown": 27,
+      "disparos_com_cooldown": 26,
+      "disparos_por_min_com_cooldown": 1.733,
+      "reducao_vs_3q_cd_pct": 72.92,
+      "reducao_vs_bruto_pct": 97.29
+    },
+    {
+      "dwell_time_s": 0.75,
+      "disparos_sem_cooldown": 9,
+      "disparos_com_cooldown": 9,
+      "disparos_por_min_com_cooldown": 0.6,
+      "reducao_vs_3q_cd_pct": 90.62,
+      "reducao_vs_bruto_pct": 99.06
+    },
+    {
+      "dwell_time_s": 1.0,
+      "disparos_sem_cooldown": 3,
+      "disparos_com_cooldown": 3,
+      "disparos_por_min_com_cooldown": 0.2,
+      "reducao_vs_3q_cd_pct": 96.88,
+      "reducao_vs_bruto_pct": 99.69
+    },
+    {
+      "dwell_time_s": 1.5,
+      "disparos_sem_cooldown": 0,
+      "disparos_com_cooldown": 0,
+      "disparos_por_min_com_cooldown": 0.0,
+      "reducao_vs_3q_cd_pct": 100.0,
+      "reducao_vs_bruto_pct": 100.0
+    }
+  ],
+  "sensibilidade_tau": [
+    {
+      "limiar_tau": 0.15,
+      "FPR_aberto_bruto_mao_pct": 1.068,
+      "R1_quadros_1q_bruto": 96,
+      "R3_disparos_3q_cd": 7,
+      "R4_disparos_dwell05_cd": 1,
+      "R5_disparos_completo_dwell_cd": 0,
+      "R5_disparos_por_min": 0.0
+    },
+    {
+      "limiar_tau": 0.2,
+      "FPR_aberto_bruto_mao_pct": 4.227,
+      "R1_quadros_1q_bruto": 380,
+      "R3_disparos_3q_cd": 30,
+      "R4_disparos_dwell05_cd": 8,
+      "R5_disparos_completo_dwell_cd": 0,
+      "R5_disparos_por_min": 0.0
+    },
+    {
+      "limiar_tau": 0.25,
+      "FPR_aberto_bruto_mao_pct": 10.657,
+      "R1_quadros_1q_bruto": 958,
+      "R3_disparos_3q_cd": 96,
+      "R4_disparos_dwell05_cd": 26,
+      "R5_disparos_completo_dwell_cd": 3,
+      "R5_disparos_por_min": 0.2
+    },
+    {
+      "limiar_tau": 0.3,
+      "FPR_aberto_bruto_mao_pct": 20.469,
+      "R1_quadros_1q_bruto": 1840,
+      "R3_disparos_3q_cd": 190,
+      "R4_disparos_dwell05_cd": 65,
+      "R5_disparos_completo_dwell_cd": 23,
+      "R5_disparos_por_min": 1.533
+    },
+    {
+      "limiar_tau": 0.35,
+      "FPR_aberto_bruto_mao_pct": 30.048,
+      "R1_quadros_1q_bruto": 2701,
+      "R3_disparos_3q_cd": 303,
+      "R4_disparos_dwell05_cd": 109,
+      "R5_disparos_completo_dwell_cd": 49,
+      "R5_disparos_por_min": 3.267
+    }
+  ]
+}

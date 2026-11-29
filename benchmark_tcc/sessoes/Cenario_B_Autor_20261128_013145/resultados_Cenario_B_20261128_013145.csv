@@ -1,0 +1,254 @@
+index,cenario,operador,gesto_esperado,gesto_identificado,resultado,tempo_inferencia_ms,tempo_classificacao_ms,tempo_pipeline_ms,tempo_acionamento_ms,distancia_e,confianca,limiar_tau,quadros_confirmacao,arquivo_print,timestamp
+1,B,Autor,Mão Aberta,Mão Aberta,true,21.82,0.16,22.75,151.22,0.0358,0.7932,0.25,3,prints/001_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:31:47.563
+2,B,Autor,Punho Fechado,Punho Fechado,true,21.19,0.162,22.1,148.37,0.0268,0.8437,0.25,3,prints/002_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:31:50.927
+3,B,Autor,Indicador Apontando,Indicador Apontando,true,24.25,0.16,25.2,148.73,0.0232,0.8641,0.25,3,prints/003_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:31:54.277
+4,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.31,0.161,22.24,151.27,0.0257,0.8499,0.25,3,prints/004_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:31:57.717
+5,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,22.55,0.161,23.45,151.78,0.0902,0.5109,0.25,3,prints/005_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:32:01.107
+6,B,Autor,Mão Aberta,Mão Aberta,true,21.29,0.162,22.23,152.45,0.0687,0.6178,0.25,3,prints/006_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:32:04.463
+7,B,Autor,Punho Fechado,Punho Fechado,true,21.78,0.161,22.72,146.43,0.0372,0.785,0.25,3,prints/007_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:32:07.898
+8,B,Autor,Indicador Apontando,Indicador Apontando,true,22.74,0.161,23.64,148.61,0.0311,0.8193,0.25,3,prints/008_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:32:11.317
+9,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,24.23,0.165,25.21,150.37,0.0169,0.9004,0.25,3,prints/009_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:32:14.721
+10,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.43,0.166,22.37,147.42,0.036,0.792,0.25,3,prints/010_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:32:18.111
+11,B,Autor,Mão Aberta,Mão Aberta,true,27.14,0.16,28.07,152.97,0.0697,0.6125,0.25,3,prints/011_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:32:21.521
+12,B,Autor,Punho Fechado,Punho Fechado,true,21.35,0.163,22.32,151.41,0.0578,0.6739,0.25,3,prints/012_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:32:24.949
+13,B,Autor,Indicador Apontando,Indicador Apontando,true,23.7,0.161,24.66,149.38,0.0119,0.9295,0.25,3,prints/013_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:32:28.412
+14,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,22.45,0.16,23.42,156.9,0.0157,0.9074,0.25,3,prints/014_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:32:31.812
+15,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,22.14,0.161,23.07,149.35,0.13,0.3325,0.25,3,prints/015_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:32:35.260
+16,B,Autor,Mão Aberta,Mão Aberta,true,21.01,0.161,21.97,151.35,0.023,0.8654,0.25,3,prints/016_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:32:38.626
+17,B,Autor,Punho Fechado,Punho Fechado,true,21.22,0.161,22.17,147.29,0.0388,0.7765,0.25,3,prints/017_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:32:41.989
+18,B,Autor,Indicador Apontando,Indicador Apontando,true,24.24,0.161,25.22,151.29,0.0179,0.8945,0.25,3,prints/018_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:32:45.440
+19,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,25.58,0.165,26.55,154.72,0.0391,0.7749,0.25,3,prints/019_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:32:48.894
+20,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.39,0.161,22.38,149.14,0.0849,0.5365,0.25,3,prints/020_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:32:52.321
+21,B,Autor,Mão Aberta,Mão Aberta,true,22.31,0.162,23.31,146.96,0.0492,0.7199,0.25,3,prints/021_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:32:55.716
+22,B,Autor,Punho Fechado,Punho Fechado,true,21.6,0.195,22.56,160.78,0.0502,0.7146,0.25,3,prints/022_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:32:59.096
+23,B,Autor,Indicador Apontando,Indicador Apontando,true,21.53,0.161,22.47,147.11,0.0392,0.7741,0.25,3,prints/023_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:33:02.528
+24,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.39,0.218,22.48,146.77,0.0216,0.8733,0.25,3,prints/024_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:33:05.976
+25,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,28.49,0.269,29.71,167.57,0.0339,0.8038,0.25,3,prints/025_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:33:09.351
+26,B,Autor,Mão Aberta,Mão Aberta,true,22.22,0.171,23.21,155.45,0.047,0.7316,0.25,3,prints/026_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:33:12.787
+27,B,Autor,Punho Fechado,Punho Fechado,true,21.57,0.159,22.48,146.97,0.1276,0.3427,0.25,3,prints/027_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:33:16.254
+28,B,Autor,Indicador Apontando,Indicador Apontando,true,26.32,0.242,27.6,167.31,0.0204,0.8801,0.25,3,prints/028_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:33:19.712
+29,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.36,0.161,22.31,146.21,0.02,0.8824,0.25,3,prints/029_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:33:23.068
+30,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,28.1,0.161,29.04,154.44,0.0609,0.6581,0.25,3,prints/030_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:33:26.440
+31,B,Autor,Mão Aberta,Mão Aberta,true,21.38,0.17,22.4,150.23,0.0543,0.6927,0.25,3,prints/031_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:33:29.890
+32,B,Autor,Punho Fechado,Punho Fechado,true,21.81,0.16,22.74,148.47,0.1151,0.3964,0.25,3,prints/032_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:33:33.266
+33,B,Autor,Indicador Apontando,Indicador Apontando,true,21.45,0.163,22.4,147.33,0.0933,0.4962,0.25,3,prints/033_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:33:36.710
+34,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,22.14,0.2,23.14,147.97,0.0248,0.8547,0.25,3,prints/034_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:33:40.111
+35,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.46,0.16,22.42,148.18,0.0511,0.7094,0.25,3,prints/035_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:33:43.493
+36,B,Autor,Mão Aberta,Mão Aberta,true,21.4,0.162,22.36,147.0,0.0495,0.7185,0.25,3,prints/036_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:33:46.822
+37,B,Autor,Punho Fechado,Punho Fechado,true,21.41,0.163,22.39,151.42,0.037,0.7864,0.25,3,prints/037_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:33:50.258
+38,B,Autor,Indicador Apontando,Indicador Apontando,true,21.68,0.163,22.64,149.78,0.0709,0.6062,0.25,3,prints/038_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:33:53.683
+39,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.45,0.2,22.49,150.61,0.0115,0.932,0.25,3,prints/039_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:33:57.058
+40,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,22.15,0.163,23.32,148.37,0.0225,0.8682,0.25,3,prints/040_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:34:00.436
+41,B,Autor,Mão Aberta,Mão Aberta,true,22.14,0.161,23.07,147.33,0.0524,0.7026,0.25,3,prints/041_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:34:03.796
+42,B,Autor,Punho Fechado,Punho Fechado,true,22.41,0.164,23.41,151.08,0.0292,0.8301,0.25,3,prints/042_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:34:07.257
+43,B,Autor,Indicador Apontando,Indicador Apontando,true,23.34,0.16,24.37,148.52,0.03,0.8257,0.25,3,prints/043_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:34:10.668
+44,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.46,0.177,22.55,146.45,0.0367,0.7882,0.25,3,prints/044_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:34:14.046
+45,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,26.83,0.171,27.74,152.43,0.034,0.8029,0.25,3,prints/045_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:34:17.503
+46,B,Autor,Mão Aberta,Mão Aberta,true,22.03,0.16,22.98,149.58,0.0392,0.7741,0.25,3,prints/046_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:34:20.897
+47,B,Autor,Punho Fechado,Punho Fechado,true,21.39,0.165,22.34,346.33,0.0892,0.5156,0.25,3,prints/047_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:34:24.482
+48,B,Autor,Indicador Apontando,Indicador Apontando,true,21.98,0.237,23.06,147.61,0.0379,0.7813,0.25,3,prints/048_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:34:27.882
+49,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.02,0.162,22.08,145.43,0.0257,0.8498,0.25,3,prints/049_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:34:31.312
+50,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,22.49,0.162,23.46,149.3,0.0235,0.8624,0.25,3,prints/050_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:34:34.707
+51,B,Autor,Mão Aberta,Mão Aberta,true,29.63,0.169,30.57,154.89,0.1336,0.3176,0.25,3,prints/051_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:34:38.135
+52,B,Autor,Punho Fechado,Punho Fechado,true,21.21,0.173,22.15,147.22,0.1238,0.3587,0.25,3,prints/052_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:34:41.550
+53,B,Autor,Indicador Apontando,Indicador Apontando,true,24.79,0.163,25.76,151.86,0.0341,0.8024,0.25,3,prints/053_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:34:44.897
+54,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.94,0.164,22.89,150.12,0.0726,0.5979,0.25,3,prints/054_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:34:48.330
+55,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.63,0.161,22.57,148.78,0.0625,0.6497,0.25,3,prints/055_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:34:51.767
+56,B,Autor,Mão Aberta,Mão Aberta,true,21.67,0.165,22.68,147.95,0.0291,0.8304,0.25,3,prints/056_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:34:55.199
+57,B,Autor,Punho Fechado,REJEITADO,false,22.77,0.16,23.74,2020.83,0.1597,0.217,0.25,3,prints/057_CenB_esp-Punho_Fechado_id-REJEITADO_false.png,2026-11-28T01:35:45.013
+58,B,Autor,Indicador Apontando,Indicador Apontando,true,21.26,0.177,22.23,149.55,0.0482,0.7251,0.25,3,prints/058_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:35:56.962
+59,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,28.3,0.164,29.27,155.49,0.0127,0.9248,0.25,3,prints/059_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:36:00.391
+60,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,22.9,0.161,23.93,155.17,0.0417,0.7606,0.25,3,prints/060_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:36:03.796
+61,B,Autor,Mão Aberta,Mão Aberta,true,22.29,0.16,23.3,149.17,0.0547,0.6904,0.25,3,prints/061_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:36:07.218
+62,B,Autor,Punho Fechado,Punho Fechado,true,21.97,0.16,23.14,148.08,0.069,0.6161,0.25,3,prints/062_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:36:10.664
+63,B,Autor,Indicador Apontando,Pinça Indicador-Polegar,false,22.45,0.168,23.42,168.54,0.0774,0.5738,0.25,3,prints/063_CenB_esp-Indicador_Apontando_id-Pinca_Indicador-Polegar_false.png,2026-11-28T01:36:14.122
+64,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.41,0.162,22.36,147.26,0.0373,0.7849,0.25,3,prints/064_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:36:17.466
+65,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.35,0.163,22.51,148.41,0.0452,0.7412,0.25,3,prints/065_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:36:20.827
+66,B,Autor,Mão Aberta,Mão Aberta,true,28.86,0.27,30.38,155.84,0.0402,0.769,0.25,3,prints/066_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:36:24.289
+67,B,Autor,Punho Fechado,Punho Fechado,true,22.17,0.284,23.48,148.49,0.0225,0.8683,0.25,3,prints/067_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:36:27.657
+68,B,Autor,Indicador Apontando,Indicador Apontando,true,22.77,0.234,23.83,148.55,0.0173,0.8982,0.25,3,prints/068_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:36:31.056
+69,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.57,0.161,22.53,147.03,0.0248,0.8547,0.25,3,prints/069_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:36:34.446
+70,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.76,0.158,22.72,146.98,0.0404,0.7675,0.25,3,prints/070_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:36:37.808
+71,B,Autor,Mão Aberta,Mão Aberta,true,21.64,0.162,22.58,146.59,0.0612,0.6565,0.25,3,prints/071_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:36:41.188
+72,B,Autor,Punho Fechado,Punho Fechado,true,22.04,0.162,22.97,146.98,0.0257,0.8498,0.25,3,prints/072_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:36:44.629
+73,B,Autor,Indicador Apontando,Indicador Apontando,true,21.25,0.16,22.2,152.23,0.0571,0.6776,0.25,3,prints/073_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:36:48.038
+74,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.61,0.161,22.52,150.3,0.1296,0.334,0.25,3,prints/074_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:36:51.493
+75,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.75,0.165,22.72,154.67,0.1189,0.3798,0.25,3,prints/075_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:36:54.940
+76,B,Autor,Mão Aberta,Mão Aberta,true,21.18,0.162,22.1,145.78,0.0124,0.9268,0.25,3,prints/076_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:36:58.309
+77,B,Autor,Punho Fechado,Punho Fechado,true,21.45,0.165,22.54,148.32,0.0323,0.8126,0.25,3,prints/077_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:37:01.761
+78,B,Autor,Indicador Apontando,Indicador Apontando,true,21.23,0.161,22.26,155.86,0.026,0.8482,0.25,3,prints/078_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:37:05.189
+79,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,22.71,0.227,24.16,149.94,0.0786,0.5677,0.25,3,prints/079_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:37:08.580
+80,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,22.57,0.184,23.59,154.91,0.0291,0.8304,0.25,3,prints/080_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:37:12.038
+81,B,Autor,Mão Aberta,Mão Aberta,true,25.34,0.182,26.59,151.01,0.0297,0.8274,0.25,3,prints/081_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:37:15.408
+82,B,Autor,Punho Fechado,Punho Fechado,true,21.7,0.161,22.73,154.34,0.0549,0.6896,0.25,3,prints/082_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:37:18.780
+83,B,Autor,Indicador Apontando,Indicador Apontando,true,21.73,0.162,22.64,150.74,0.0529,0.7,0.25,3,prints/083_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:37:22.251
+84,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.35,0.17,22.27,145.65,0.0396,0.7722,0.25,3,prints/084_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:37:25.672
+85,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.6,0.161,22.57,148.89,0.0485,0.7235,0.25,3,prints/085_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:37:29.084
+86,B,Autor,Mão Aberta,Mão Aberta,true,21.57,0.161,22.55,148.31,0.0771,0.575,0.25,3,prints/086_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:37:32.498
+87,B,Autor,Punho Fechado,Punho Fechado,true,21.13,0.167,22.04,146.35,0.0748,0.5869,0.25,3,prints/087_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:37:35.862
+88,B,Autor,Indicador Apontando,Indicador Apontando,true,23.43,0.16,24.38,149.13,0.0248,0.8552,0.25,3,prints/088_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:37:39.271
+89,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.57,0.162,22.57,149.77,0.037,0.7862,0.25,3,prints/089_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:37:42.680
+90,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.1,0.162,22.04,149.76,0.0937,0.4941,0.25,3,prints/090_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:37:46.130
+91,B,Autor,Mão Aberta,Mão Aberta,true,27.76,0.163,28.79,159.8,0.0247,0.8556,0.25,3,prints/091_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:37:49.584
+92,B,Autor,Punho Fechado,Punho Fechado,true,21.73,0.175,22.78,154.65,0.0897,0.5135,0.25,3,prints/092_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:37:53.096
+93,B,Autor,Indicador Apontando,Indicador Apontando,true,21.13,0.162,22.09,158.01,0.0433,0.752,0.25,3,prints/093_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:37:56.508
+94,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.54,0.165,22.51,154.47,0.0306,0.8219,0.25,3,prints/094_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:37:59.976
+95,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.27,0.166,22.24,153.1,0.0469,0.7321,0.25,3,prints/095_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:38:03.379
+96,B,Autor,Mão Aberta,Mão Aberta,true,21.61,0.164,22.57,148.95,0.0431,0.753,0.25,3,prints/096_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:38:06.820
+97,B,Autor,Punho Fechado,Punho Fechado,true,21.4,0.16,22.33,148.63,0.0585,0.6704,0.25,3,prints/097_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:38:10.253
+98,B,Autor,Indicador Apontando,Pinça Indicador-Polegar,false,21.88,0.162,22.83,155.22,0.0747,0.5874,0.25,3,prints/098_CenB_esp-Indicador_Apontando_id-Pinca_Indicador-Polegar_false.png,2026-11-28T01:38:13.630
+99,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.47,0.162,22.44,146.95,0.013,0.923,0.25,3,prints/099_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:38:17.029
+100,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.33,0.263,22.43,147.48,0.0214,0.8745,0.25,3,prints/100_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:38:20.446
+101,B,Autor,Mão Aberta,Mão Aberta,true,23.4,0.173,24.4,154.81,0.0493,0.7195,0.25,3,prints/101_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:38:23.895
+102,B,Autor,Punho Fechado,Punho Fechado,true,21.19,0.169,22.17,146.54,0.0509,0.7106,0.25,3,prints/102_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:38:27.233
+103,B,Autor,Indicador Apontando,Indicador Apontando,true,23.49,0.163,24.48,149.55,0.0413,0.7625,0.25,3,prints/103_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:38:30.619
+104,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,22.26,0.202,23.49,150.55,0.034,0.803,0.25,3,prints/104_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:38:34.004
+105,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,22.13,0.163,23.11,148.55,0.0341,0.8023,0.25,3,prints/105_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:38:37.410
+106,B,Autor,Mão Aberta,Mão Aberta,true,22.5,0.161,23.49,147.44,0.0349,0.7981,0.25,3,prints/106_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:38:40.842
+107,B,Autor,Punho Fechado,Punho Fechado,true,21.43,0.168,22.37,169.16,0.0426,0.7558,0.25,3,prints/107_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:38:44.289
+108,B,Autor,Indicador Apontando,Indicador Apontando,true,21.81,0.165,22.76,149.55,0.0251,0.8531,0.25,3,prints/108_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:38:47.702
+109,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,22.95,0.251,24.04,148.28,0.0179,0.8948,0.25,3,prints/109_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:38:51.137
+110,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,25.7,0.29,27.21,167.15,0.0432,0.7526,0.25,3,prints/110_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:38:54.527
+111,B,Autor,Mão Aberta,Mão Aberta,true,24.23,0.163,25.23,150.88,0.0229,0.8655,0.25,3,prints/111_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:38:57.943
+112,B,Autor,Punho Fechado,Punho Fechado,true,21.15,0.163,22.15,145.9,0.0248,0.8549,0.25,3,prints/112_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:39:01.390
+113,B,Autor,Indicador Apontando,Indicador Apontando,true,29.92,0.27,31.44,157.48,0.0218,0.8724,0.25,3,prints/113_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:39:04.868
+114,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,22.65,0.162,23.61,148.14,0.0196,0.8846,0.25,3,prints/114_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:39:08.295
+115,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,26.02,0.18,27.08,152.0,0.0367,0.788,0.25,3,prints/115_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:39:11.658
+116,B,Autor,Mão Aberta,Mão Aberta,true,21.28,0.164,22.23,147.06,0.0211,0.8762,0.25,3,prints/116_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:39:15.039
+117,B,Autor,Punho Fechado,Punho Fechado,true,21.71,0.167,22.68,149.59,0.0218,0.8723,0.25,3,prints/117_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:39:18.514
+118,B,Autor,Indicador Apontando,Indicador Apontando,true,21.68,0.162,22.89,155.77,0.0335,0.8061,0.25,3,prints/118_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:39:21.945
+119,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.69,0.164,22.85,149.39,0.0244,0.857,0.25,3,prints/119_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:39:25.316
+120,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.78,0.163,22.72,148.14,0.0695,0.6133,0.25,3,prints/120_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:39:28.714
+121,B,Autor,Mão Aberta,Mão Aberta,true,20.92,0.161,21.86,151.23,0.0827,0.5476,0.25,3,prints/121_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:39:32.069
+122,B,Autor,Punho Fechado,Punho Fechado,true,21.8,0.169,22.78,158.27,0.0749,0.586,0.25,3,prints/122_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:39:35.501
+123,B,Autor,Indicador Apontando,Indicador Apontando,true,21.45,0.16,22.51,148.18,0.0148,0.9123,0.25,3,prints/123_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:39:38.874
+124,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,22.48,0.167,23.47,158.52,0.0177,0.8958,0.25,3,prints/124_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:39:42.315
+125,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.39,0.162,22.36,149.54,0.0392,0.774,0.25,3,prints/125_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:39:45.751
+126,B,Autor,Mão Aberta,Mão Aberta,true,21.5,0.162,22.45,146.42,0.0144,0.9151,0.25,3,prints/126_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:40:05.095
+127,B,Autor,Punho Fechado,Punho Fechado,true,21.36,0.17,22.32,220.97,0.1099,0.4194,0.25,3,prints/127_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:40:08.584
+128,B,Autor,Indicador Apontando,Indicador Apontando,true,20.94,0.163,21.9,148.52,0.1037,0.4478,0.25,3,prints/128_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:40:12.029
+129,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.25,0.162,22.32,152.5,0.0315,0.8171,0.25,3,prints/129_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:40:15.398
+130,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.77,0.162,22.82,148.84,0.0229,0.866,0.25,3,prints/130_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:40:18.790
+131,B,Autor,Mão Aberta,Mão Aberta,true,22.0,0.21,23.07,166.02,0.0186,0.8906,0.25,3,prints/131_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:40:22.154
+132,B,Autor,Punho Fechado,Punho Fechado,true,21.66,0.168,22.63,149.12,0.06,0.6627,0.25,3,prints/132_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:40:25.560
+133,B,Autor,Indicador Apontando,Indicador Apontando,true,21.48,0.164,22.45,147.95,0.0255,0.8511,0.25,3,prints/133_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:40:29.023
+134,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,27.36,0.278,28.82,165.87,0.0403,0.7682,0.25,3,prints/134_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:40:32.470
+135,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.7,0.163,22.65,148.56,0.0212,0.8754,0.25,3,prints/135_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:40:35.848
+136,B,Autor,Mão Aberta,Mão Aberta,true,21.43,0.164,22.38,146.66,0.097,0.4788,0.25,3,prints/136_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:40:39.210
+137,B,Autor,Punho Fechado,Punho Fechado,true,21.33,0.163,22.3,153.81,0.0192,0.8872,0.25,3,prints/137_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:40:42.678
+138,B,Autor,Indicador Apontando,Indicador Apontando,true,21.16,0.16,22.1,146.79,0.0336,0.8053,0.25,3,prints/138_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:40:46.098
+139,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,23.54,0.261,25.1,150.26,0.034,0.8033,0.25,3,prints/139_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:40:49.506
+140,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.72,0.163,22.91,150.16,0.0208,0.878,0.25,3,prints/140_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:40:52.990
+140,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,28.85,0.183,29.91,157.42,0.0305,0.8226,0.25,3,prints/140_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:41:07.680
+141,B,Autor,Mão Aberta,Mão Aberta,true,30.05,0.166,31.64,167.73,0.0532,0.6985,0.25,3,prints/141_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:41:11.122
+142,B,Autor,Punho Fechado,Punho Fechado,true,32.13,0.165,33.45,172.31,0.0322,0.8132,0.25,3,prints/142_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:41:14.517
+143,B,Autor,Indicador Apontando,Indicador Apontando,true,31.05,0.164,32.65,167.15,0.0602,0.6617,0.25,3,prints/143_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:41:17.913
+144,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.14,0.161,22.12,146.11,0.0573,0.6766,0.25,3,prints/144_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:41:21.314
+145,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,25.91,0.162,27.05,162.96,0.0416,0.7608,0.25,3,prints/145_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:41:24.781
+146,B,Autor,Mão Aberta,Mão Aberta,true,35.2,0.387,37.29,175.57,0.0366,0.7885,0.25,3,prints/146_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:41:28.156
+147,B,Autor,Punho Fechado,Punho Fechado,true,31.18,0.165,32.6,168.24,0.0264,0.8458,0.25,3,prints/147_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:41:31.591
+148,B,Autor,Indicador Apontando,Indicador Apontando,true,26.01,0.173,27.08,155.64,0.0561,0.6832,0.25,3,prints/148_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:41:34.989
+149,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,22.32,0.198,23.34,148.15,0.0575,0.6758,0.25,3,prints/149_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:41:38.391
+150,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,24.0,0.161,24.97,151.25,0.0272,0.8411,0.25,3,prints/150_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:41:41.807
+150,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.37,0.173,22.37,358.27,0.0453,0.7408,0.25,3,prints/150_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:43:52.095
+151,B,Autor,Mão Aberta,Mão Aberta,true,22.44,0.161,23.41,146.85,0.0647,0.6381,0.25,3,prints/151_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:43:55.469
+152,B,Autor,Punho Fechado,Punho Fechado,true,21.33,0.167,22.29,230.28,0.0779,0.5711,0.25,3,prints/152_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:43:59.004
+153,B,Autor,Indicador Apontando,Indicador Apontando,true,21.76,0.171,22.76,147.04,0.0507,0.7115,0.25,3,prints/153_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:44:02.384
+154,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.51,0.166,22.53,146.25,0.0126,0.9253,0.25,3,prints/154_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:44:05.762
+155,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,25.84,0.168,26.83,163.52,0.0513,0.7084,0.25,3,prints/155_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:44:09.127
+155,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.37,0.161,22.34,147.48,0.0358,0.793,0.25,3,prints/155_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:44:47.616
+156,B,Autor,Mão Aberta,Mão Aberta,true,22.61,0.21,23.91,149.96,0.0419,0.7596,0.25,3,prints/156_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:44:51.017
+157,B,Autor,Punho Fechado,Punho Fechado,true,23.27,0.166,24.2,149.55,0.0284,0.8346,0.25,3,prints/157_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:44:54.446
+158,B,Autor,Indicador Apontando,Indicador Apontando,true,21.63,0.163,22.59,146.55,0.03,0.8256,0.25,3,prints/158_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:44:57.808
+159,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.63,0.163,22.58,149.27,0.0315,0.8171,0.25,3,prints/159_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:45:01.233
+160,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,22.35,0.167,23.29,165.41,0.0823,0.5494,0.25,3,prints/160_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:45:04.686
+161,B,Autor,Mão Aberta,Mão Aberta,true,21.35,0.17,22.3,147.91,0.0516,0.7071,0.25,3,prints/161_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:45:08.097
+162,B,Autor,Punho Fechado,Punho Fechado,true,26.28,0.163,27.23,152.07,0.0528,0.7007,0.25,3,prints/162_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:45:11.513
+163,B,Autor,Indicador Apontando,Indicador Apontando,true,23.05,0.216,24.12,155.66,0.0426,0.7557,0.25,3,prints/163_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:45:14.958
+164,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.26,0.163,22.22,145.8,0.0687,0.6177,0.25,3,prints/164_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:45:18.368
+165,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,22.15,0.164,23.27,152.29,0.0416,0.7613,0.25,3,prints/165_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:45:21.820
+166,B,Autor,Mão Aberta,Mão Aberta,true,21.92,0.161,22.95,152.28,0.0426,0.7556,0.25,3,prints/166_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:45:25.223
+167,B,Autor,Punho Fechado,Punho Fechado,true,22.08,0.163,23.27,148.3,0.0382,0.78,0.25,3,prints/167_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:45:28.585
+168,B,Autor,Indicador Apontando,Indicador Apontando,true,21.27,0.164,22.21,146.8,0.0404,0.7675,0.25,3,prints/168_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:45:31.980
+169,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,22.1,0.2,23.13,156.46,0.0402,0.7686,0.25,3,prints/169_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:45:35.392
+170,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,26.74,0.162,27.68,151.71,0.056,0.6836,0.25,3,prints/170_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:45:38.820
+171,B,Autor,Mão Aberta,Mão Aberta,true,22.53,0.166,23.5,149.4,0.0491,0.7206,0.25,3,prints/171_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:45:42.223
+172,B,Autor,Punho Fechado,Punho Fechado,true,22.24,0.161,23.21,149.24,0.0349,0.7979,0.25,3,prints/172_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:45:45.566
+173,B,Autor,Indicador Apontando,Indicador Apontando,true,22.05,0.164,23.39,147.74,0.0277,0.8384,0.25,3,prints/173_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:45:48.921
+174,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.28,0.163,22.22,146.32,0.0283,0.8353,0.25,3,prints/174_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:45:52.389
+175,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.14,0.16,22.11,147.8,0.0405,0.7673,0.25,3,prints/175_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:45:55.817
+176,B,Autor,Mão Aberta,Mão Aberta,true,30.1,0.161,31.07,166.77,0.0806,0.558,0.25,3,prints/176_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:45:59.265
+177,B,Autor,Punho Fechado,Punho Fechado,true,21.72,0.163,22.68,147.47,0.0643,0.6401,0.25,3,prints/177_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:46:26.816
+178,B,Autor,Indicador Apontando,Indicador Apontando,true,21.31,0.162,22.26,148.58,0.0608,0.6582,0.25,3,prints/178_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:46:30.260
+179,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.23,0.181,22.24,147.15,0.0523,0.7034,0.25,3,prints/179_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:46:33.664
+180,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.81,0.239,23.26,149.32,0.0413,0.7625,0.25,3,prints/180_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:46:37.117
+181,B,Autor,Mão Aberta,Mão Aberta,true,22.59,0.162,23.55,148.77,0.0637,0.6433,0.25,3,prints/181_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:46:40.484
+182,B,Autor,Punho Fechado,Punho Fechado,true,21.21,0.162,22.19,147.26,0.0603,0.6608,0.25,3,prints/182_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:46:43.859
+183,B,Autor,Indicador Apontando,Indicador Apontando,true,21.31,0.162,22.24,146.76,0.0634,0.645,0.25,3,prints/183_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:46:47.332
+184,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,26.25,0.165,27.2,155.35,0.0652,0.6354,0.25,3,prints/184_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:46:50.696
+185,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.85,0.163,22.85,148.07,0.0629,0.6473,0.25,3,prints/185_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:46:54.061
+186,B,Autor,Mão Aberta,Mão Aberta,true,26.05,0.164,26.97,157.42,0.1299,0.3331,0.25,3,prints/186_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:46:57.464
+187,B,Autor,Punho Fechado,Punho Fechado,true,21.0,0.16,21.95,146.28,0.0833,0.5445,0.25,3,prints/187_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:47:00.908
+188,B,Autor,Indicador Apontando,Pinça Indicador-Polegar,false,21.35,0.172,22.34,149.04,0.0642,0.6405,0.25,3,prints/188_CenB_esp-Indicador_Apontando_id-Pinca_Indicador-Polegar_false.png,2026-11-28T01:47:04.299
+189,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.17,0.161,22.26,147.51,0.0599,0.663,0.25,3,prints/189_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:47:07.688
+190,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.47,0.162,22.43,148.11,0.0487,0.7226,0.25,3,prints/190_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:47:11.064
+191,B,Autor,Mão Aberta,Mão Aberta,true,32.13,0.222,33.88,171.08,0.0442,0.7471,0.25,3,prints/191_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:48:13.580
+192,B,Autor,Punho Fechado,Punho Fechado,true,22.87,0.164,23.87,420.63,0.0655,0.6339,0.25,3,prints/192_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:48:17.321
+193,B,Autor,Indicador Apontando,Indicador Apontando,true,25.68,0.164,26.57,151.42,0.0543,0.6923,0.25,3,prints/193_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:48:20.753
+194,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.29,0.162,22.21,147.72,0.0533,0.6979,0.25,3,prints/194_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:48:24.190
+195,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.4,0.165,22.36,150.95,0.0672,0.6255,0.25,3,prints/195_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:48:27.601
+196,B,Autor,Mão Aberta,Mão Aberta,true,22.64,0.233,23.74,148.41,0.0166,0.9018,0.25,3,prints/196_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:48:31.058
+197,B,Autor,Punho Fechado,Punho Fechado,true,21.29,0.166,22.21,148.36,0.0291,0.8306,0.25,3,prints/197_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:48:34.457
+198,B,Autor,Indicador Apontando,Indicador Apontando,true,21.3,0.161,22.24,146.32,0.0542,0.6932,0.25,3,prints/198_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:48:37.865
+199,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.8,0.162,22.82,149.74,0.066,0.6312,0.25,3,prints/199_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:48:41.259
+200,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.37,0.161,22.33,152.92,0.0567,0.68,0.25,3,prints/200_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:48:44.703
+201,B,Autor,Mão Aberta,Mão Aberta,true,21.2,0.164,22.17,147.16,0.033,0.8089,0.25,3,prints/201_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:48:48.154
+202,B,Autor,Punho Fechado,Punho Fechado,true,21.76,0.162,22.7,147.69,0.044,0.7479,0.25,3,prints/202_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:48:51.609
+203,B,Autor,Indicador Apontando,Indicador Apontando,true,24.34,0.162,25.28,151.03,0.0547,0.6903,0.25,3,prints/203_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:48:55.032
+204,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,22.47,0.162,23.41,148.04,0.0519,0.7053,0.25,3,prints/204_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:48:58.436
+205,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.62,0.169,22.69,155.41,0.0352,0.7965,0.25,3,prints/205_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:49:01.915
+206,B,Autor,Mão Aberta,Mão Aberta,true,22.05,0.162,23.14,147.3,0.0585,0.6703,0.25,3,prints/206_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:49:05.351
+207,B,Autor,Punho Fechado,Punho Fechado,true,26.85,0.205,27.97,152.16,0.0443,0.7461,0.25,3,prints/207_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:49:08.801
+208,B,Autor,Indicador Apontando,Indicador Apontando,true,21.71,0.162,22.67,152.11,0.0487,0.7225,0.25,3,prints/208_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:49:12.179
+209,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,23.78,0.162,24.73,152.23,0.0432,0.7526,0.25,3,prints/209_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:49:15.628
+210,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,23.22,0.161,24.16,148.3,0.062,0.6519,0.25,3,prints/210_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:49:19.029
+211,B,Autor,Mão Aberta,Mão Aberta,true,21.21,0.162,22.13,161.17,0.0193,0.8867,0.25,3,prints/211_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:49:22.479
+212,B,Autor,Punho Fechado,Punho Fechado,true,20.88,0.162,21.8,146.92,0.0495,0.7181,0.25,3,prints/212_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:49:25.886
+213,B,Autor,Indicador Apontando,Indicador Apontando,true,21.23,0.164,22.33,147.54,0.0454,0.7404,0.25,3,prints/213_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:49:29.272
+214,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,25.66,0.167,26.62,163.76,0.0412,0.7635,0.25,3,prints/214_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:49:32.717
+215,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.43,0.161,22.41,147.26,0.0532,0.6984,0.25,3,prints/215_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:49:36.084
+216,B,Autor,Mão Aberta,Mão Aberta,true,21.37,0.162,22.32,145.82,0.0177,0.8955,0.25,3,prints/216_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:49:39.546
+217,B,Autor,Punho Fechado,Punho Fechado,true,24.01,0.165,24.99,149.7,0.0518,0.7061,0.25,3,prints/217_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:49:42.979
+218,B,Autor,Indicador Apontando,Indicador Apontando,true,20.97,0.176,21.93,153.18,0.0673,0.6246,0.25,3,prints/218_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:49:46.418
+219,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.33,0.162,22.27,153.73,0.0484,0.724,0.25,3,prints/219_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:49:49.899
+220,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,23.85,0.167,24.8,158.75,0.0584,0.6712,0.25,3,prints/220_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:49:53.365
+221,B,Autor,Mão Aberta,Mão Aberta,true,21.03,0.16,22.03,147.9,0.02,0.8825,0.25,3,prints/221_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:49:56.800
+222,B,Autor,Punho Fechado,Punho Fechado,true,21.65,0.238,22.78,147.84,0.0523,0.7031,0.25,3,prints/222_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:50:00.169
+223,B,Autor,Indicador Apontando,Indicador Apontando,true,21.2,0.175,22.17,146.99,0.0418,0.7598,0.25,3,prints/223_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:50:03.634
+224,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.49,0.163,22.45,146.9,0.0437,0.7497,0.25,3,prints/224_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:50:07.061
+225,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,23.15,0.235,24.54,150.14,0.0476,0.7283,0.25,3,prints/225_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:50:10.525
+226,B,Autor,Mão Aberta,Mão Aberta,true,21.19,0.161,22.14,145.86,0.0182,0.8927,0.25,3,prints/226_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:50:13.950
+227,B,Autor,Punho Fechado,Punho Fechado,true,21.53,0.193,22.71,146.88,0.024,0.8594,0.25,3,prints/227_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:50:17.380
+228,B,Autor,Indicador Apontando,Indicador Apontando,true,21.22,0.177,22.17,147.32,0.029,0.8314,0.25,3,prints/228_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:50:20.835
+229,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,21.25,0.159,22.21,146.26,0.0171,0.8995,0.25,3,prints/229_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:50:24.265
+230,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,24.54,0.164,25.52,155.27,0.0405,0.7673,0.25,3,prints/230_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:50:27.636
+231,B,Autor,Mão Aberta,Mão Aberta,true,26.92,0.199,27.9,151.46,0.0291,0.8307,0.25,3,prints/231_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:50:31.110
+232,B,Autor,Punho Fechado,Punho Fechado,true,21.82,0.16,22.77,146.89,0.0461,0.7366,0.25,3,prints/232_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:50:34.452
+233,B,Autor,Indicador Apontando,Indicador Apontando,true,31.92,0.161,32.91,442.69,0.0331,0.8083,0.25,3,prints/233_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:50:38.132
+234,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,22.61,0.162,23.57,148.32,0.018,0.894,0.25,3,prints/234_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:50:41.544
+235,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.78,0.162,22.73,148.83,0.0806,0.5578,0.25,3,prints/235_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:50:52.389
+236,B,Autor,Mão Aberta,Mão Aberta,true,21.6,0.164,22.58,148.76,0.0396,0.7723,0.25,3,prints/236_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:50:55.859
+237,B,Autor,Punho Fechado,Punho Fechado,true,22.68,0.164,23.65,154.35,0.0306,0.822,0.25,3,prints/237_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:50:59.288
+238,B,Autor,Indicador Apontando,Indicador Apontando,true,26.25,0.161,27.27,154.26,0.0339,0.8037,0.25,3,prints/238_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:51:02.688
+239,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,22.21,0.16,23.25,149.58,0.0242,0.8586,0.25,3,prints/239_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:51:06.063
+240,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.29,0.163,22.22,149.52,0.0332,0.8077,0.25,3,prints/240_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:51:09.517
+241,B,Autor,Mão Aberta,Mão Aberta,true,21.43,0.162,22.37,148.04,0.0304,0.8234,0.25,3,prints/241_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:51:12.885
+242,B,Autor,Punho Fechado,Punho Fechado,true,21.67,0.162,22.59,152.1,0.0312,0.8189,0.25,3,prints/242_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:51:16.385
+243,B,Autor,Indicador Apontando,Indicador Apontando,true,21.15,0.162,22.13,767.88,0.0326,0.8107,0.25,3,prints/243_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:51:20.472
+244,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,22.22,0.165,23.2,155.65,0.0293,0.8295,0.25,3,prints/244_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:51:23.846
+245,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,22.83,0.16,23.82,148.53,0.1026,0.4525,0.25,3,prints/245_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:51:27.302
+246,B,Autor,Mão Aberta,Mão Aberta,true,21.71,0.161,22.69,146.71,0.0756,0.5827,0.25,3,prints/246_CenB_esp-Mao_Aberta_id-Mao_Aberta_true.png,2026-11-28T01:51:30.659
+247,B,Autor,Punho Fechado,Punho Fechado,true,21.76,0.17,22.75,148.91,0.0596,0.6644,0.25,3,prints/247_CenB_esp-Punho_Fechado_id-Punho_Fechado_true.png,2026-11-28T01:51:34.100
+248,B,Autor,Indicador Apontando,Indicador Apontando,true,21.23,0.162,22.22,146.72,0.0232,0.8643,0.25,3,prints/248_CenB_esp-Indicador_Apontando_id-Indicador_Apontando_true.png,2026-11-28T01:51:37.522
+249,B,Autor,Gesto de Paz / V,Gesto de Paz / V,true,24.79,0.166,25.78,150.9,0.0506,0.7124,0.25,3,prints/249_CenB_esp-Gesto_Paz_V_id-Gesto_de_Paz_V_true.png,2026-11-28T01:51:40.991
+250,B,Autor,Pinça Indicador-Polegar,Pinça Indicador-Polegar,true,21.41,0.162,22.37,147.91,0.0696,0.6129,0.25,3,prints/250_CenB_esp-Pinca_Indicador_Polegar_id-Pinca_Indicador-Polegar_true.png,2026-11-28T01:51:44.465

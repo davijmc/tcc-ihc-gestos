@@ -203,11 +203,13 @@ def remove_gesture_from_dict(data: dict, gesture_index: int):
     return data
 
 
-def save_gesture_capture(dict_name: str, gesture_key: str, landmarks_data: dict) -> str:
+def save_gesture_capture(dict_name: str, gesture_key: str, landmarks_data: dict,
+                         overwrite: bool = True) -> str:
     """
     Salva os landmarks normalizados de uma captura de gesto em disco.
     Usa gesture_key (preferencialmente o rótulo único do gesto) para evitar
     sobrescrever capturas de gestos diferentes com mesma postura base.
+    Por padrão (overwrite=True), substitui capturas anteriores do mesmo gesto.
     """
     ensure_dict_dir()
     safe_name = safe_gesture_name(gesture_key)
@@ -215,7 +217,15 @@ def save_gesture_capture(dict_name: str, gesture_key: str, landmarks_data: dict)
     os.makedirs(gesture_dir, exist_ok=True)
 
     existing = [f for f in os.listdir(gesture_dir) if f.endswith(".json")]
-    idx = len(existing)
+    if overwrite:
+        for fname in existing:
+            try:
+                os.remove(os.path.join(gesture_dir, fname))
+            except OSError:
+                pass
+        idx = 0
+    else:
+        idx = len(existing)
     capture_path = os.path.join(gesture_dir, f"capture_{idx:04d}.json")
 
     with open(capture_path, "w", encoding="utf-8") as f:

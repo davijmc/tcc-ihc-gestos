@@ -36,7 +36,7 @@ from gesture_classifier import (
     dtw_distance,
     landmark_distance,
 )
-from dictionary_runner import DictionaryRunner, parse_pyautogui_command
+from dictionary_runner import DEFAULT_DWELL_TIME, DictionaryRunner, parse_pyautogui_command
 import dictionary_manager as dm
 
 
@@ -195,22 +195,22 @@ except ValueError:
     pass
 print("  Whitelist e parser AST validados ✓")
 
-# [10] Sustentação temporal + Cooldown (Midas Touch) no DictionaryRunner
-print("\n[10] Mitigação Midas Touch (sustentação + cooldown) no DictionaryRunner")
+# [10] Sustentação rápida (3q, dwell=0) + Cooldown no DictionaryRunner
+print("\n[10] Mitigação Midas Touch modo rápido (3q + cooldown) no DictionaryRunner")
 dispatched = []
-runner = DictionaryRunner(dict_custom, cooldown=1.0, confirmation_frames=3)
+runner = DictionaryRunner(dict_custom, cooldown=1.0, confirmation_frames=3, dwell_time=0.0)
 runner._exec_computer = lambda cmd, label: dispatched.append((label, cmd))
 assert runner.start()
 # 2 frames não devem disparar ainda
 obs = [{"normalized_landmarks": norm_right, "gesture": "POINTING", "handedness": "Right"}]
-runner.on_gesture_detected(obs)
-runner.on_gesture_detected(obs)
+runner.on_gesture_detected(obs, now=0.00)
+runner.on_gesture_detected(obs, now=0.05)
 assert len(dispatched) == 0, "Disparou antes dos 3 frames de sustentação"
 # 3o frame confirma e dispara
-runner.on_gesture_detected(obs)
+runner.on_gesture_detected(obs, now=0.10)
 assert len(dispatched) == 1 and dispatched[0][0] == "Avançar Slide"
 # 4o frame dentro do cooldown não deve repetir
-runner.on_gesture_detected(obs)
+runner.on_gesture_detected(obs, now=0.15)
 assert len(dispatched) == 1, "Repetiu dentro da janela de cooldown"
 runner.stop()
 print("  Sustentação de 3 frames e cooldown de 1.0s validados ✓")
@@ -344,6 +344,94 @@ assert rec_stub.get_gesture_name(make_open_hand(mirrored=True), "Left") == "OPEN
 assert rec_stub.get_gesture_name(make_open_hand(mirrored=False), "Left") == "OPEN_HAND"
 print("  OPEN_HAND reconhecido em ambas orientações e lateralidades ✓")
 
+# [15] Trava de Dwell Time (1.0s) + Reinício de Ciclo + Cooldown (1.0s)
+print("\n[15] Trava anti-Midas Touch por Dwell Time (1.0s contínuo + reinício + cooldown)")
+assert DEFAULT_DWELL_TIME == 1.0
+disp_dwell = []
+runner_dw = DictionaryRunner(dict_custom, cooldown=1.0, confirmation_frames=3)
+runner_dw._exec_computer = lambda cmd, label: disp_dwell.append((label, cmd))
+assert runner_dw.start()
+# Passagem rápida de 0.4s (9 quadros) -> NÃO pode disparar!
+for step_i in range(9):
+    runner_dw.on_gesture_detected(obs, now=step_i * 0.05)
+assert len(disp_dwell) == 0, "Disparou indevidamente em gesto rápido < 1.0s"
+# Perda momentânea da mão zera o temporizador!
+runner_dw.on_gesture_detected([], now=0.50)
+assert not runner_dw.get_dwell_status(now=0.50)["active"]
+# Nova sustentação firme de t=1.00 até t=2.00 (1.00s exatos) -> Dispara #1 em t=2.00!
+for step_i in range(20):
+    runner_dw.on_gesture_detected(obs, now=1.00 + step_i * 0.05)
+assert len(disp_dwell) == 0
+runner_dw.on_gesture_detected(obs, now=2.00)
+assert len(disp_dwell) == 1, f"Esperava 1 disparo em t=2.00s, obteve {len(disp_dwell)}"
+# Mantendo a mão parada por apenas +0.50s (t=2.50s) -> NÃO pode repetir ainda!
+for step_i in range(1, 11):
+    runner_dw.on_gesture_detected(obs, now=2.00 + step_i * 0.05)
+assert len(disp_dwell) == 1, "Repetiu antes de completar novo ciclo de 1.0s"
+# Completando mais 1.00s contínuo (t=3.00s) -> Dispara #2!
+for step_i in range(11, 21):
+    runner_dw.on_gesture_detected(obs, now=2.00 + step_i * 0.05)
+assert len(disp_dwell) == 2, f"Esperava 2o disparo após +1.0s sustentado, obteve {len(disp_dwell)}"
+runner_dw.stop()
+print("  Dwell Time de 1.0s, reset ao perder mão e repetição cadenciada validados ✓")
+
+# [16] Sobrescrita na recaptura e penalidade de lateralidade 1.15 com 2 mãos visíveis
+print("\n[16] Sobrescrita ao recapturar gesto e penalidade 1.15 para n_obs == 2 sem mão correspondente")
+test_recap_dir = tempfile.mkdtemp()
+orig_dir_16 = dm.DICTIONARIES_DIR
+dm.DICTIONARIES_DIR = test_recap_dir
+try:
+    p_old = dm.save_gesture_capture("DictRecap", "Meu Gesto", {
+        "gesture_name": "OPEN_HAND",
+        "label": "Meu Gesto",
+        "handedness": "Right",
+        "normalized_landmarks": [landmarks_to_list(norm_left)],
+    })
+    p_new = dm.save_gesture_capture("DictRecap", "Meu Gesto", {
+        "gesture_name": "POINTING",
+        "label": "Meu Gesto",
+        "handedness": "Right",
+        "normalized_landmarks": [landmarks_to_list(norm_right)],
+    })
+    files_in_dir = [f for f in os.listdir(os.path.dirname(p_new)) if f.endswith(".json")]
+    assert len(files_in_dir) == 1, f"Recaptura acumulou arquivos antigos: {files_in_dir}"
+    assert os.path.abspath(p_old) == os.path.abspath(p_new)
+
+    clf_2h = GestureClassifier({
+        "threshold": 0.25,
+        "mode": "dinamico",
+        "gestures": [{
+            "gesture_name": "POINTING",
+            "label": "Apontar Dir",
+            "handedness": "Right",
+            "command_type": "computador",
+            "command": "press('right')",
+            "captured_landmarks_path": p_new,
+            "reference_landmarks": [landmarks_to_list(norm_right)],
+        }],
+    })
+    # Duas mãos Left visíveis para gesto cadastrado como Right -> deve aplicar penalidade 1.15
+    noisy_right = norm_right.copy()
+    noisy_right[8, 0] += 0.35
+    d_base = landmark_distance(norm_right, noisy_right)
+    res_mismatch_2h = clf_2h.classify_detailed([
+        {"normalized_landmarks": noisy_right, "gesture": "POINTING", "handedness": "Left"},
+        {"normalized_landmarks": noisy_right, "gesture": "POINTING", "handedness": "Left"},
+    ])
+    assert abs(res_mismatch_2h["best_distance"] - d_base * 1.15) < 1e-5, (
+        f"Esperava penalidade 1.15 ({d_base * 1.15:.5f}), obteve {res_mismatch_2h['best_distance']:.5f}"
+    )
+    # Quando uma das duas mãos é Right -> sem penalidade
+    res_match_2h = clf_2h.classify_detailed([
+        {"normalized_landmarks": noisy_right, "gesture": "POINTING", "handedness": "Left"},
+        {"normalized_landmarks": noisy_right, "gesture": "POINTING", "handedness": "Right"},
+    ])
+    assert abs(res_match_2h["best_distance"] - d_base) < 1e-5
+    print("  Sobrescrita na recaptura e penalidade 1.15 em n_obs == 2 validadas ✓")
+finally:
+    dm.DICTIONARIES_DIR = orig_dir_16
+    shutil.rmtree(test_recap_dir)
+
 print("\n" + "=" * 64)
-print("TODOS OS 14 TESTES PASSARAM COM SUCESSO!")
+print("TODOS OS 16 TESTES PASSARAM COM SUCESSO!")
 print("=" * 64)

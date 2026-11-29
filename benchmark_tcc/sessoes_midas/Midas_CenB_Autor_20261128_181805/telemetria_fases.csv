@@ -1,0 +1,5 @@
+fase_codigo,fase_nome,duracao_s,quadros_totais,quadros_com_mao,presenca_mao_pct,R1_quadros_1q_bruto,R1_episodios_1q,R2_disparos_3q_sem_cd,R3_disparos_3q_cd,R4_disparos_dwell05_cd,R5_disparos_completo_dwell_cd,R5_disparos_por_min,FPR_aberto_bruto_mao_pct
+F1_CONVERSACAO,Fase 1/4: Conversação,269.94,2889,2635,91.21,616,386,109,56,6,0,0.0,23.378
+F2_DIGITACAO_MOUSE,Fase 2/4: Teclado e Mouse,270.04,2741,2706,98.72,3,3,0,0,0,0,0.0,0.111
+F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,179.94,1911,1771,92.67,339,106,173,40,20,3,1.0,19.142
+F4_REPOUSO_ATIVO,Fase 4/4: Repouso na Bancada,180.12,2007,1877,93.52,0,0,0,0,0,0,0.0,0.0

@@ -1,0 +1,283 @@
+event_id,tempo_sessao_s,fase_codigo,fase_nome,cenario,operador,gesto_disparado,distancia_e,confianca,limiar_tau,dwell_config_s,disparou_R2_3q_sem_cd,disparou_R3_3q_cd,disparou_R4_dwell05_cd,disparou_R5_completo_dwell_cd,tempo_inferencia_ms,tempo_classificacao_ms,tempo_pipeline_ms,arquivo_print,timestamp
+1,7.506,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1572,0.2261,0.25,1.0,true,true,false,false,31.53,0.174,33.03,,2026-11-28T18:18:12.704
+2,23.879,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.1463,0.2673,0.25,1.0,true,true,false,false,27.18,0.173,28.26,,2026-11-28T18:18:29.077
+3,24.411,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.155,0.2343,0.25,1.0,true,true,false,false,32.59,0.178,33.57,,2026-11-28T18:18:29.609
+4,38.33,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Indicador Apontando,0.1452,0.2714,0.25,1.0,true,true,false,false,28.53,0.168,29.54,,2026-11-28T18:18:43.529
+5,39.875,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.157,0.2269,0.25,1.0,true,true,false,false,24.04,0.166,25.13,,2026-11-28T18:18:45.073
+6,50.301,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.0969,0.479,0.25,1.0,true,true,false,false,22.71,0.17,23.95,,2026-11-28T18:18:55.499
+7,51.274,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1365,0.3059,0.25,1.0,true,false,false,false,31.19,0.174,32.79,,2026-11-28T18:18:56.472
+8,51.372,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.14,0.2917,0.25,1.0,true,true,false,false,35.07,0.169,36.72,,2026-11-28T18:18:56.570
+9,53.763,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1551,0.2339,0.25,1.0,true,true,false,false,31.86,0.173,33.33,,2026-11-28T18:18:58.962
+10,53.874,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.138,0.2997,0.25,1.0,true,false,false,false,36.64,0.185,38.35,,2026-11-28T18:18:59.072
+11,55.878,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Indicador Apontando,0.1558,0.2314,0.25,1.0,true,true,false,false,39.46,0.169,40.97,,2026-11-28T18:19:01.076
+12,55.969,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Indicador Apontando,0.1437,0.2773,0.25,1.0,true,false,false,false,25.57,0.168,26.6,,2026-11-28T18:19:01.167
+13,58.711,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1531,0.2415,0.25,1.0,true,true,false,false,37.81,0.257,39.59,,2026-11-28T18:19:03.910
+14,62.087,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1395,0.2938,0.25,1.0,true,true,false,false,34.22,0.17,35.66,,2026-11-28T18:19:07.286
+15,64.592,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1162,0.3914,0.25,1.0,true,true,false,false,34.0,0.17,35.41,,2026-11-28T18:19:09.791
+16,66.323,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.092,0.5025,0.25,1.0,true,true,false,false,24.36,0.166,25.47,,2026-11-28T18:19:11.521
+17,66.409,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.1276,0.3424,0.25,1.0,true,false,false,false,22.66,0.168,23.67,,2026-11-28T18:19:11.608
+18,77.084,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.117,0.3882,0.25,1.0,true,true,false,false,23.49,0.173,24.98,,2026-11-28T18:19:22.282
+19,77.193,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1419,0.2843,0.25,1.0,true,false,false,false,34.63,0.276,36.15,,2026-11-28T18:19:22.391
+20,77.286,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1463,0.2672,0.25,1.0,true,false,false,false,30.87,0.172,32.31,,2026-11-28T18:19:22.485
+21,77.383,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1581,0.2229,0.25,1.0,true,false,false,false,34.18,0.176,35.68,,2026-11-28T18:19:22.582
+22,80.211,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.1492,0.256,0.25,1.0,true,true,false,false,23.08,0.168,24.22,,2026-11-28T18:19:25.410
+23,81.177,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.096,0.4835,0.25,1.0,true,true,false,false,42.47,0.276,44.06,,2026-11-28T18:19:26.376
+24,83.383,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1582,0.2226,0.25,1.0,true,true,false,false,32.83,0.221,34.51,,2026-11-28T18:19:28.582
+25,83.487,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1564,0.2292,0.25,1.0,true,false,false,false,38.98,0.18,40.03,,2026-11-28T18:19:28.685
+26,90.028,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1429,0.2804,0.25,1.0,true,true,false,false,26.61,0.169,27.67,,2026-11-28T18:19:35.226
+27,90.129,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1329,0.3206,0.25,1.0,true,false,false,false,36.15,0.166,37.4,,2026-11-28T18:19:35.327
+28,90.222,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1304,0.3309,0.25,1.0,true,false,false,false,32.83,0.181,34.19,,2026-11-28T18:19:35.420
+29,104.183,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.0456,0.739,0.25,1.0,true,true,false,false,38.91,0.172,40.34,,2026-11-28T18:19:49.382
+30,104.288,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.0572,0.6774,0.25,1.0,true,false,false,false,35.25,0.255,36.71,,2026-11-28T18:19:49.486
+31,104.387,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.0777,0.5724,0.25,1.0,true,false,false,false,33.3,0.17,34.88,,2026-11-28T18:19:49.585
+32,104.479,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.0948,0.4892,0.25,1.0,true,false,true,false,31.97,0.176,33.4,,2026-11-28T18:19:49.677
+33,104.57,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.0991,0.4692,0.25,1.0,true,false,false,false,30.39,0.171,31.9,,2026-11-28T18:19:49.769
+34,108.186,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.0982,0.4731,0.25,1.0,true,true,false,false,27.53,0.169,28.73,,2026-11-28T18:19:53.384
+35,108.865,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1282,0.3399,0.25,1.0,true,false,false,false,31.75,0.188,33.3,,2026-11-28T18:19:54.063
+36,113.088,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1123,0.4089,0.25,1.0,true,true,false,false,36.89,0.323,38.56,,2026-11-28T18:19:58.287
+37,113.2,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1397,0.293,0.25,1.0,true,false,false,false,41.31,0.171,42.86,,2026-11-28T18:19:58.398
+38,113.295,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1579,0.2236,0.25,1.0,true,false,false,false,33.13,0.177,34.87,,2026-11-28T18:19:58.494
+39,115.071,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.0887,0.5184,0.25,1.0,true,true,false,false,33.59,0.17,35.32,,2026-11-28T18:20:00.270
+40,115.163,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.0976,0.4758,0.25,1.0,true,false,false,false,24.07,0.234,25.2,,2026-11-28T18:20:00.361
+41,115.248,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.1172,0.3873,0.25,1.0,true,false,false,false,22.58,0.199,23.65,,2026-11-28T18:20:00.446
+42,115.526,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.0527,0.701,0.25,1.0,true,true,false,false,33.06,0.169,34.65,,2026-11-28T18:20:00.725
+43,115.644,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.0435,0.7507,0.25,1.0,true,false,false,false,49.73,0.296,52.15,,2026-11-28T18:20:00.842
+44,115.752,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.0605,0.6601,0.25,1.0,true,false,false,false,43.5,0.223,45.41,,2026-11-28T18:20:00.950
+45,115.85,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.0899,0.5125,0.25,1.0,true,false,true,false,34.02,0.307,36.4,,2026-11-28T18:20:01.048
+46,115.948,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.1036,0.4483,0.25,1.0,true,false,false,false,32.63,0.171,34.1,,2026-11-28T18:20:01.147
+47,117.66,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Indicador Apontando,0.1444,0.2747,0.25,1.0,true,true,false,false,25.03,0.168,26.01,,2026-11-28T18:20:02.858
+48,118.68,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1253,0.3523,0.25,1.0,true,true,false,false,33.1,0.177,34.59,,2026-11-28T18:20:03.878
+49,118.783,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1358,0.3088,0.25,1.0,true,false,false,false,36.16,0.185,37.14,,2026-11-28T18:20:03.981
+50,121.148,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.149,0.2567,0.25,1.0,true,true,false,false,25.53,0.336,26.72,,2026-11-28T18:20:06.347
+51,121.242,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1614,0.2108,0.25,1.0,true,false,false,false,23.76,0.166,24.78,,2026-11-28T18:20:06.441
+52,122.767,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.0436,0.7501,0.25,1.0,true,true,false,false,31.9,0.17,33.37,,2026-11-28T18:20:07.965
+53,122.873,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.0472,0.7308,0.25,1.0,true,false,false,false,38.02,0.171,39.5,,2026-11-28T18:20:08.072
+54,122.971,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.0741,0.5903,0.25,1.0,true,false,false,false,34.48,0.419,36.27,,2026-11-28T18:20:08.169
+55,123.065,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.1043,0.4451,0.25,1.0,true,false,false,false,33.8,0.169,35.27,,2026-11-28T18:20:08.263
+56,123.146,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.1002,0.464,0.25,1.0,true,false,true,false,23.25,0.162,24.27,,2026-11-28T18:20:08.345
+57,123.24,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.1061,0.4367,0.25,1.0,true,false,false,false,34.48,0.167,35.91,,2026-11-28T18:20:08.439
+58,123.331,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.113,0.4055,0.25,1.0,true,false,false,false,28.3,0.167,29.54,,2026-11-28T18:20:08.529
+59,127.832,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Punho Fechado,0.1061,0.4367,0.25,1.0,true,true,false,false,34.35,0.168,35.78,,2026-11-28T18:20:13.030
+60,129.306,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1272,0.3442,0.25,1.0,true,true,false,false,22.66,0.164,23.71,,2026-11-28T18:20:14.504
+61,135.561,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.1499,0.2533,0.25,1.0,true,true,false,false,36.19,0.27,37.7,,2026-11-28T18:20:20.829
+62,135.668,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.0947,0.4894,0.25,1.0,true,false,false,false,37.04,0.282,38.89,,2026-11-28T18:20:20.937
+63,135.762,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.1062,0.4362,0.25,1.0,true,false,false,false,33.67,0.272,35.09,,2026-11-28T18:20:21.031
+64,135.859,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.132,0.3244,0.25,1.0,true,false,false,false,34.42,0.281,36.08,,2026-11-28T18:20:21.127
+65,135.96,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.0843,0.5397,0.25,1.0,true,false,true,false,32.43,0.921,35.53,,2026-11-28T18:20:21.229
+66,136.054,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.1052,0.4406,0.25,1.0,true,false,false,false,33.39,0.176,35.0,,2026-11-28T18:20:21.323
+67,154.237,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1495,0.2547,0.25,1.0,true,true,false,false,33.62,0.183,35.0,,2026-11-28T18:20:39.506
+68,156.752,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.129,0.3368,0.25,1.0,true,true,false,false,32.06,0.171,33.54,,2026-11-28T18:20:42.021
+69,156.853,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.1424,0.2824,0.25,1.0,true,false,false,false,31.72,0.183,33.25,,2026-11-28T18:20:42.122
+70,156.946,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.1246,0.3554,0.25,1.0,true,false,false,false,34.44,0.191,35.93,,2026-11-28T18:20:42.215
+71,158.351,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1304,0.331,0.25,1.0,true,true,false,false,31.96,0.164,33.43,,2026-11-28T18:20:43.619
+72,161.44,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.1173,0.3867,0.25,1.0,true,true,false,false,31.39,0.282,33.72,,2026-11-28T18:20:46.708
+73,161.541,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.1434,0.2783,0.25,1.0,true,false,false,false,34.36,0.194,35.87,,2026-11-28T18:20:46.810
+74,182.642,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Punho Fechado,0.0968,0.4798,0.25,1.0,true,true,false,false,31.9,0.243,33.87,,2026-11-28T18:21:07.910
+75,182.92,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.1221,0.366,0.25,1.0,true,true,false,false,32.2,0.246,33.47,,2026-11-28T18:21:08.189
+76,183.022,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.1382,0.2989,0.25,1.0,true,false,false,false,28.82,0.174,30.34,,2026-11-28T18:21:08.290
+77,183.872,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1621,0.2084,0.25,1.0,true,true,false,false,33.68,0.168,35.24,,2026-11-28T18:21:09.141
+78,187.586,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.157,0.2268,0.25,1.0,true,true,false,false,31.57,0.222,33.05,,2026-11-28T18:21:12.854
+79,193.152,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Punho Fechado,0.12,0.3749,0.25,1.0,true,true,false,false,37.06,0.18,38.46,,2026-11-28T18:21:18.420
+80,193.555,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Punho Fechado,0.1391,0.2953,0.25,1.0,true,false,false,false,46.71,0.273,49.04,,2026-11-28T18:21:18.823
+81,193.66,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Punho Fechado,0.1408,0.2888,0.25,1.0,true,false,false,false,34.77,0.174,36.24,,2026-11-28T18:21:18.929
+82,193.761,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Punho Fechado,0.1451,0.2716,0.25,1.0,true,false,false,false,37.35,0.167,39.14,,2026-11-28T18:21:19.029
+83,193.855,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Punho Fechado,0.1491,0.2564,0.25,1.0,true,false,true,false,34.71,0.168,36.16,,2026-11-28T18:21:19.124
+84,193.947,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Punho Fechado,0.1556,0.2322,0.25,1.0,true,false,false,false,32.98,0.197,34.51,,2026-11-28T18:21:19.216
+85,194.229,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.1389,0.2962,0.25,1.0,true,true,false,false,32.59,0.282,34.38,,2026-11-28T18:21:19.497
+86,194.329,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.1377,0.3012,0.25,1.0,true,false,false,false,33.31,0.17,34.89,,2026-11-28T18:21:19.598
+87,194.423,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.1583,0.2221,0.25,1.0,true,false,false,false,30.85,0.173,32.31,,2026-11-28T18:21:19.692
+88,207.28,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1549,0.2345,0.25,1.0,true,true,false,false,36.57,0.395,39.47,,2026-11-28T18:21:32.548
+89,211.281,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1538,0.2389,0.25,1.0,true,true,false,false,22.86,0.172,23.9,,2026-11-28T18:21:36.550
+90,228.799,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1066,0.4346,0.25,1.0,true,true,false,false,32.23,0.17,33.66,,2026-11-28T18:21:54.068
+91,228.899,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1138,0.4023,0.25,1.0,true,false,false,false,34.64,0.171,36.12,,2026-11-28T18:21:54.168
+92,229.566,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.1444,0.2744,0.25,1.0,true,true,false,false,38.51,0.258,40.71,,2026-11-28T18:21:54.835
+93,233.735,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Indicador Apontando,0.1546,0.2357,0.25,1.0,true,true,false,false,24.45,0.168,25.42,,2026-11-28T18:21:59.003
+94,234.031,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.13,0.3323,0.25,1.0,true,true,false,false,43.06,0.253,44.54,,2026-11-28T18:21:59.300
+95,235.894,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Indicador Apontando,0.1554,0.2327,0.25,1.0,true,true,false,false,36.07,0.169,37.52,,2026-11-28T18:22:01.163
+96,241.452,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Indicador Apontando,0.1467,0.2656,0.25,1.0,true,true,false,false,46.73,0.341,48.46,,2026-11-28T18:22:06.720
+97,243.679,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.1347,0.3131,0.25,1.0,true,true,false,false,31.4,0.171,33.05,,2026-11-28T18:22:08.948
+98,248.913,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1464,0.2666,0.25,1.0,true,true,false,false,35.97,0.174,37.44,,2026-11-28T18:22:14.182
+99,253.847,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Mão Aberta,0.1232,0.3612,0.25,1.0,true,true,false,false,35.67,0.278,37.2,,2026-11-28T18:22:19.116
+100,254.885,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1346,0.3135,0.25,1.0,true,true,false,false,26.31,0.167,27.27,,2026-11-28T18:22:20.154
+101,254.985,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1375,0.3017,0.25,1.0,true,false,false,false,34.12,0.195,35.12,,2026-11-28T18:22:20.254
+102,255.079,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.0987,0.4707,0.25,1.0,true,false,false,false,32.4,0.17,33.75,,2026-11-28T18:22:20.348
+103,255.182,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.0978,0.4749,0.25,1.0,true,false,false,false,38.79,0.173,40.25,,2026-11-28T18:22:20.451
+104,255.266,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.0996,0.4668,0.25,1.0,true,false,true,false,23.08,0.167,24.18,,2026-11-28T18:22:20.535
+105,255.35,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.0918,0.5035,0.25,1.0,true,false,false,false,22.5,0.225,23.73,,2026-11-28T18:22:20.619
+106,256.921,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Pinça Indicador-Polegar,0.1215,0.3686,0.25,1.0,true,true,false,false,36.54,0.291,38.9,,2026-11-28T18:22:22.189
+107,259.425,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Indicador Apontando,0.1435,0.2781,0.25,1.0,true,true,false,false,23.64,0.164,24.68,,2026-11-28T18:22:24.693
+108,264.428,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.1627,0.2062,0.25,1.0,true,true,false,false,34.04,0.182,35.46,,2026-11-28T18:22:29.697
+109,267.944,F1_CONVERSACAO,Fase 1/4: Conversação,B,Autor,Gesto de Paz / V,0.159,0.2196,0.25,1.0,true,true,false,false,33.14,0.174,34.59,,2026-11-28T18:22:33.213
+110,546.451,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.14,0.2917,0.25,1.0,true,true,false,false,23.96,0.167,24.99,,2026-11-28T18:27:40.534
+111,546.542,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1509,0.2497,0.25,1.0,true,false,false,false,24.74,0.221,25.94,,2026-11-28T18:27:40.625
+112,548.802,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1204,0.3735,0.25,1.0,true,true,false,false,41.59,0.202,43.03,,2026-11-28T18:27:42.885
+113,548.929,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1227,0.3636,0.25,1.0,true,false,false,false,54.17,0.18,55.31,,2026-11-28T18:27:43.012
+114,549.039,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.128,0.3408,0.25,1.0,true,false,false,false,37.54,0.178,38.86,,2026-11-28T18:27:43.122
+115,549.137,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1313,0.3271,0.25,1.0,true,false,true,false,28.93,0.169,29.96,,2026-11-28T18:27:43.220
+116,552.996,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1125,0.408,0.25,1.0,true,true,false,false,39.73,0.243,41.68,,2026-11-28T18:27:47.079
+117,553.106,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1115,0.4122,0.25,1.0,true,false,false,false,37.73,0.175,39.23,,2026-11-28T18:27:47.189
+118,553.202,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1156,0.3943,0.25,1.0,true,false,false,false,31.03,0.176,32.82,,2026-11-28T18:27:47.285
+119,553.294,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1106,0.4165,0.25,1.0,true,false,false,false,32.36,0.169,33.85,,2026-11-28T18:27:47.377
+120,553.39,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1034,0.4491,0.25,1.0,true,false,true,false,31.97,0.168,33.4,,2026-11-28T18:27:47.473
+121,553.491,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.0967,0.4802,0.25,1.0,true,false,false,false,38.25,0.173,39.69,,2026-11-28T18:27:47.574
+122,553.601,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1075,0.4303,0.25,1.0,true,false,false,false,36.43,0.177,38.0,,2026-11-28T18:27:47.685
+123,553.696,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1219,0.3666,0.25,1.0,true,false,false,false,32.89,0.174,34.35,,2026-11-28T18:27:47.779
+124,554.179,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1445,0.2742,0.25,1.0,true,true,false,false,42.03,0.201,43.98,,2026-11-28T18:27:48.262
+125,554.296,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1531,0.2414,0.25,1.0,true,false,false,false,39.13,0.209,40.8,,2026-11-28T18:27:48.379
+126,554.393,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1524,0.2441,0.25,1.0,true,false,false,false,38.63,0.168,40.25,,2026-11-28T18:27:48.476
+127,554.488,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1549,0.2348,0.25,1.0,true,false,true,false,33.19,0.168,34.57,,2026-11-28T18:27:48.571
+128,559.529,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1632,0.2047,0.25,1.0,true,true,false,false,34.4,0.19,36.06,,2026-11-28T18:27:53.612
+129,559.63,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1617,0.21,0.25,1.0,true,false,false,false,32.57,0.169,34.1,,2026-11-28T18:27:53.713
+130,559.728,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1625,0.2071,0.25,1.0,true,false,false,false,35.88,0.169,37.31,,2026-11-28T18:27:53.811
+131,559.823,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1609,0.2129,0.25,1.0,true,false,true,false,32.07,0.169,33.66,,2026-11-28T18:27:53.906
+132,559.924,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1624,0.2073,0.25,1.0,true,false,false,false,35.24,0.264,37.6,,2026-11-28T18:27:54.007
+133,560.02,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1603,0.2148,0.25,1.0,true,false,false,false,32.47,0.177,33.89,,2026-11-28T18:27:54.103
+134,560.112,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1609,0.2127,0.25,1.0,true,false,false,false,33.05,0.167,34.42,,2026-11-28T18:27:54.195
+135,560.867,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1576,0.2248,0.25,1.0,true,true,false,false,33.08,0.17,34.58,,2026-11-28T18:27:54.950
+136,564.112,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1394,0.2944,0.25,1.0,true,true,false,false,35.9,0.171,37.3,,2026-11-28T18:27:58.195
+137,564.21,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1483,0.2593,0.25,1.0,true,false,false,false,31.48,0.172,32.87,,2026-11-28T18:27:58.293
+138,564.31,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1508,0.2501,0.25,1.0,true,false,false,false,34.3,0.17,35.8,,2026-11-28T18:27:58.393
+139,564.403,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1548,0.2352,0.25,1.0,true,false,false,false,33.63,0.171,35.15,,2026-11-28T18:27:58.486
+140,564.514,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.16,0.216,0.25,1.0,true,false,true,false,46.24,0.183,49.24,,2026-11-28T18:27:58.597
+141,581.843,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1415,0.2859,0.25,1.0,true,true,false,false,35.28,0.17,36.7,,2026-11-28T18:28:15.926
+142,587.179,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Indicador Apontando,0.1568,0.2277,0.25,1.0,true,true,false,false,37.04,0.171,38.62,,2026-11-28T18:28:21.262
+143,587.283,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Indicador Apontando,0.1549,0.2348,0.25,1.0,true,false,false,false,31.91,0.172,33.57,,2026-11-28T18:28:21.366
+144,587.379,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Indicador Apontando,0.1556,0.232,0.25,1.0,true,false,false,false,32.02,0.426,33.8,,2026-11-28T18:28:21.462
+145,587.471,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Indicador Apontando,0.1546,0.2357,0.25,1.0,true,false,false,false,32.92,0.17,34.3,,2026-11-28T18:28:21.554
+146,587.567,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Indicador Apontando,0.1605,0.2142,0.25,1.0,true,false,true,false,32.29,0.171,33.71,,2026-11-28T18:28:21.650
+147,589.662,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1438,0.277,0.25,1.0,true,true,false,false,31.25,0.258,33.1,,2026-11-28T18:28:23.745
+148,589.766,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1403,0.2906,0.25,1.0,true,false,false,false,38.07,0.172,39.54,,2026-11-28T18:28:23.849
+149,589.864,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1358,0.3085,0.25,1.0,true,false,false,false,33.46,0.255,35.64,,2026-11-28T18:28:23.947
+150,589.958,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.124,0.3578,0.25,1.0,true,false,false,false,32.86,0.259,34.57,,2026-11-28T18:28:24.041
+151,590.049,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1343,0.315,0.25,1.0,true,false,true,false,32.07,0.173,33.66,,2026-11-28T18:28:24.132
+152,590.147,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1518,0.2464,0.25,1.0,true,false,false,false,36.49,0.23,38.05,,2026-11-28T18:28:24.230
+153,590.432,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1349,0.3123,0.25,1.0,true,true,false,false,31.67,0.171,33.06,,2026-11-28T18:28:24.515
+154,590.535,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.14,0.2918,0.25,1.0,true,false,false,false,32.09,0.175,33.93,,2026-11-28T18:28:24.618
+155,590.64,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1478,0.2615,0.25,1.0,true,false,false,false,43.93,0.175,45.57,,2026-11-28T18:28:24.723
+156,591.137,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1254,0.352,0.25,1.0,true,false,false,false,33.28,0.171,34.71,,2026-11-28T18:28:25.220
+157,591.234,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1349,0.3125,0.25,1.0,true,false,false,false,35.17,0.171,36.63,,2026-11-28T18:28:25.317
+158,591.526,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.0939,0.4936,0.25,1.0,true,true,false,false,34.68,0.169,36.11,,2026-11-28T18:28:25.609
+159,591.628,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.086,0.5315,0.25,1.0,true,false,false,false,33.94,0.174,35.45,,2026-11-28T18:28:25.711
+160,591.729,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.0893,0.5154,0.25,1.0,true,false,false,false,42.51,0.173,43.98,,2026-11-28T18:28:25.812
+161,591.823,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.0998,0.4656,0.25,1.0,true,false,false,false,32.64,0.172,34.14,,2026-11-28T18:28:25.906
+162,591.913,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1088,0.4244,0.25,1.0,true,false,true,false,30.88,0.17,32.3,,2026-11-28T18:28:25.996
+163,592.31,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1147,0.3981,0.25,1.0,true,false,false,false,35.37,0.172,36.84,,2026-11-28T18:28:26.393
+164,592.408,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1086,0.4254,0.25,1.0,true,false,false,false,31.59,0.173,33.09,,2026-11-28T18:28:26.491
+165,592.506,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1055,0.4395,0.25,1.0,true,false,false,false,34.31,0.185,35.92,,2026-11-28T18:28:26.589
+166,592.6,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1086,0.4252,0.25,1.0,true,true,false,false,34.45,0.17,36.01,,2026-11-28T18:28:26.683
+167,592.981,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.091,0.5072,0.25,1.0,true,true,false,false,33.43,0.214,34.9,,2026-11-28T18:28:27.064
+168,593.083,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1183,0.3826,0.25,1.0,true,false,false,false,34.88,0.247,37.03,,2026-11-28T18:28:27.166
+169,594.407,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1413,0.2867,0.25,1.0,true,true,false,false,32.5,0.205,34.35,,2026-11-28T18:28:28.490
+170,594.515,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1239,0.3584,0.25,1.0,true,false,false,false,35.69,0.171,37.22,,2026-11-28T18:28:28.598
+171,594.608,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1157,0.3938,0.25,1.0,true,false,false,false,32.07,0.17,33.49,,2026-11-28T18:28:28.691
+172,594.7,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1163,0.3912,0.25,1.0,true,false,false,false,32.21,0.171,33.66,,2026-11-28T18:28:28.783
+173,594.795,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1266,0.3466,0.25,1.0,true,false,true,false,35.05,0.28,36.31,,2026-11-28T18:28:28.878
+174,594.886,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1361,0.3074,0.25,1.0,true,false,false,false,32.02,0.287,33.4,,2026-11-28T18:28:28.969
+175,594.98,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1466,0.2659,0.25,1.0,true,false,false,false,31.89,0.173,33.32,,2026-11-28T18:28:29.063
+176,595.076,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1523,0.2444,0.25,1.0,true,false,false,false,31.84,0.178,33.36,,2026-11-28T18:28:29.159
+177,597.122,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1524,0.2439,0.25,1.0,true,true,false,false,32.31,0.338,34.27,,2026-11-28T18:28:31.205
+178,597.226,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1501,0.2525,0.25,1.0,true,false,false,false,34.92,0.17,36.38,,2026-11-28T18:28:31.309
+179,597.321,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1506,0.2507,0.25,1.0,true,false,false,false,36.31,0.171,37.67,,2026-11-28T18:28:31.404
+180,597.416,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1528,0.2425,0.25,1.0,true,false,false,false,32.39,0.278,34.12,,2026-11-28T18:28:31.499
+181,597.513,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1537,0.239,0.25,1.0,true,false,true,false,37.28,0.174,38.87,,2026-11-28T18:28:31.596
+182,597.605,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1596,0.2176,0.25,1.0,true,false,false,false,32.41,0.245,34.1,,2026-11-28T18:28:31.688
+183,598.827,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1364,0.3065,0.25,1.0,true,true,false,false,31.98,0.2,33.46,,2026-11-28T18:28:32.910
+184,598.93,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1337,0.3174,0.25,1.0,true,false,false,false,36.15,0.173,37.61,,2026-11-28T18:28:33.013
+185,599.023,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1325,0.322,0.25,1.0,true,false,false,false,34.6,0.172,35.57,,2026-11-28T18:28:33.106
+186,599.115,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1299,0.3328,0.25,1.0,true,false,false,false,33.28,0.169,34.7,,2026-11-28T18:28:33.198
+187,599.212,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1474,0.2628,0.25,1.0,true,false,true,false,30.45,0.359,32.18,,2026-11-28T18:28:33.295
+188,599.308,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1318,0.325,0.25,1.0,true,false,false,false,33.46,0.174,35.43,,2026-11-28T18:28:33.391
+189,599.877,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1062,0.4363,0.25,1.0,true,true,false,false,33.67,0.176,35.25,,2026-11-28T18:28:33.960
+190,600.165,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1363,0.3069,0.25,1.0,true,true,false,false,35.1,0.175,36.55,,2026-11-28T18:28:34.248
+191,600.267,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1524,0.2441,0.25,1.0,true,false,false,false,32.77,0.169,34.18,,2026-11-28T18:28:34.350
+192,600.363,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1639,0.202,0.25,1.0,true,false,false,false,34.86,0.169,35.86,,2026-11-28T18:28:34.446
+193,601.441,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1584,0.2219,0.25,1.0,true,true,false,false,36.48,0.171,37.93,,2026-11-28T18:28:35.524
+194,601.541,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1583,0.222,0.25,1.0,true,false,false,false,31.21,0.175,32.89,,2026-11-28T18:28:35.624
+195,601.637,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1556,0.2321,0.25,1.0,true,false,false,false,35.0,0.173,36.45,,2026-11-28T18:28:35.720
+196,601.729,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1553,0.2331,0.25,1.0,true,false,false,false,33.06,0.171,34.52,,2026-11-28T18:28:35.812
+197,601.828,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1528,0.2426,0.25,1.0,true,false,true,false,35.54,0.17,36.99,,2026-11-28T18:28:35.911
+198,601.923,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1512,0.2485,0.25,1.0,true,false,false,false,34.83,0.18,36.55,,2026-11-28T18:28:36.006
+199,602.02,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.163,0.2052,0.25,1.0,true,false,false,false,33.28,0.172,34.67,,2026-11-28T18:28:36.103
+200,602.118,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.136,0.3078,0.25,1.0,true,false,false,false,34.31,0.306,35.99,,2026-11-28T18:28:36.201
+201,608.207,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1211,0.3701,0.25,1.0,true,true,false,false,32.92,0.199,34.75,,2026-11-28T18:28:42.290
+202,608.31,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1143,0.4001,0.25,1.0,true,false,false,false,32.67,0.178,34.97,,2026-11-28T18:28:42.393
+203,608.471,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1127,0.4071,0.25,1.0,true,false,false,false,32.86,0.171,34.32,,2026-11-28T18:28:42.554
+204,608.567,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.112,0.4103,0.25,1.0,true,false,true,false,32.81,0.17,34.3,,2026-11-28T18:28:42.650
+205,608.657,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1128,0.4065,0.25,1.0,true,false,false,false,31.53,0.171,33.0,,2026-11-28T18:28:42.740
+206,608.75,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1158,0.3935,0.25,1.0,true,false,false,false,32.38,0.172,33.79,,2026-11-28T18:28:42.833
+207,608.845,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1177,0.3851,0.25,1.0,true,false,false,false,34.94,0.173,36.4,,2026-11-28T18:28:42.928
+208,608.938,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1179,0.384,0.25,1.0,true,false,false,false,33.48,0.184,34.96,,2026-11-28T18:28:43.021
+209,609.03,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1193,0.3781,0.25,1.0,true,false,false,true,32.53,0.174,34.1,prints/TRIGGER_R5_001_t0609s_Pinca_Indicador-Polegar.png,2026-11-28T18:28:43.113
+210,611.362,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Indicador Apontando,0.1622,0.208,0.25,1.0,true,true,false,false,35.94,0.171,37.46,,2026-11-28T18:28:45.645
+211,611.968,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1459,0.2686,0.25,1.0,true,true,false,false,36.67,0.171,38.13,,2026-11-28T18:28:46.250
+212,612.073,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1393,0.2946,0.25,1.0,true,false,false,false,35.56,0.28,38.11,,2026-11-28T18:28:46.355
+213,612.179,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1533,0.2404,0.25,1.0,true,false,false,false,41.27,0.294,43.27,,2026-11-28T18:28:46.461
+214,612.473,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1166,0.3896,0.25,1.0,true,true,false,false,32.68,0.171,34.19,,2026-11-28T18:28:46.755
+215,612.58,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1171,0.3875,0.25,1.0,true,false,false,false,39.35,0.173,41.16,,2026-11-28T18:28:46.862
+216,612.867,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.0868,0.5275,0.25,1.0,true,true,false,false,32.26,0.178,33.8,,2026-11-28T18:28:47.150
+217,612.969,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.0873,0.525,0.25,1.0,true,false,false,false,35.76,0.17,37.21,,2026-11-28T18:28:47.252
+218,613.062,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.0928,0.4986,0.25,1.0,true,false,false,false,31.37,0.223,32.95,,2026-11-28T18:28:47.344
+219,613.159,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1136,0.4032,0.25,1.0,true,false,false,false,35.6,0.174,37.7,,2026-11-28T18:28:47.442
+220,613.254,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1132,0.4046,0.25,1.0,true,false,true,false,34.56,0.172,35.93,,2026-11-28T18:28:47.537
+221,613.356,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1108,0.4153,0.25,1.0,true,false,false,false,35.07,0.179,36.63,,2026-11-28T18:28:47.639
+222,613.46,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1083,0.4269,0.25,1.0,true,false,false,false,44.27,0.293,46.16,,2026-11-28T18:28:47.743
+223,613.564,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1078,0.4292,0.25,1.0,true,false,false,false,40.14,0.169,41.74,,2026-11-28T18:28:47.846
+224,613.663,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1125,0.408,0.25,1.0,true,false,false,false,35.7,0.17,37.29,,2026-11-28T18:28:47.946
+225,615.231,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1508,0.2499,0.25,1.0,true,true,false,false,31.85,0.173,33.53,,2026-11-28T18:28:49.513
+226,615.33,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.153,0.2418,0.25,1.0,true,false,false,false,32.35,0.268,34.01,,2026-11-28T18:28:49.612
+227,615.425,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.154,0.2381,0.25,1.0,true,false,false,false,34.61,0.167,36.09,,2026-11-28T18:28:49.708
+228,615.517,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1546,0.2356,0.25,1.0,true,false,false,false,31.4,0.171,32.83,,2026-11-28T18:28:49.799
+229,615.61,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.154,0.2381,0.25,1.0,true,false,true,false,31.63,0.195,33.11,,2026-11-28T18:28:49.892
+230,615.708,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1527,0.2426,0.25,1.0,true,false,false,false,34.01,0.168,35.58,,2026-11-28T18:28:49.991
+231,615.8,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1494,0.2552,0.25,1.0,true,false,false,false,33.06,0.171,34.53,,2026-11-28T18:28:50.083
+232,615.897,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1467,0.2658,0.25,1.0,true,false,false,false,33.52,0.248,35.08,,2026-11-28T18:28:50.180
+233,615.994,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1446,0.2736,0.25,1.0,true,false,false,false,37.15,0.21,38.72,,2026-11-28T18:28:50.276
+234,616.09,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1399,0.2923,0.25,1.0,true,false,false,true,36.58,0.171,38.06,prints/TRIGGER_R5_002_t0616s_Pinca_Indicador-Polegar.png,2026-11-28T18:28:50.373
+235,617.37,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Indicador Apontando,0.0985,0.4715,0.25,1.0,true,true,false,false,33.14,0.288,35.54,,2026-11-28T18:28:51.818
+236,617.47,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Indicador Apontando,0.1041,0.4456,0.25,1.0,true,false,false,false,32.95,0.17,34.37,,2026-11-28T18:28:51.918
+237,617.77,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.0884,0.5198,0.25,1.0,true,true,false,false,36.33,0.172,37.81,,2026-11-28T18:28:52.218
+238,617.877,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.0865,0.5287,0.25,1.0,true,false,false,false,38.73,0.171,40.34,,2026-11-28T18:28:52.325
+239,617.976,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.0878,0.5224,0.25,1.0,true,false,false,false,35.52,0.173,37.04,,2026-11-28T18:28:52.424
+240,618.069,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1,0.4647,0.25,1.0,true,false,true,false,30.55,0.178,32.58,,2026-11-28T18:28:52.517
+241,618.172,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1278,0.3416,0.25,1.0,true,false,false,false,37.11,0.177,38.58,,2026-11-28T18:28:52.620
+242,618.639,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1249,0.3539,0.25,1.0,true,true,false,false,37.24,0.168,38.63,,2026-11-28T18:28:53.087
+243,618.741,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1594,0.2181,0.25,1.0,true,false,false,false,35.53,0.172,36.96,,2026-11-28T18:28:53.189
+244,621.798,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Indicador Apontando,0.1359,0.3084,0.25,1.0,true,true,false,false,35.09,0.173,36.58,,2026-11-28T18:28:56.246
+245,622.113,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1374,0.3024,0.25,1.0,true,true,false,false,43.71,0.201,45.23,,2026-11-28T18:28:56.561
+246,622.221,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1308,0.3291,0.25,1.0,true,false,false,false,35.31,0.173,36.82,,2026-11-28T18:28:56.669
+247,622.316,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Gesto de Paz / V,0.1431,0.2798,0.25,1.0,true,false,false,false,32.69,0.171,34.09,,2026-11-28T18:28:56.764
+248,630.804,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.145,0.272,0.25,1.0,true,true,false,false,37.15,0.166,38.53,,2026-11-28T18:29:05.303
+249,631.275,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1146,0.3984,0.25,1.0,true,true,false,false,32.1,0.174,33.57,,2026-11-28T18:29:05.774
+250,631.379,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1197,0.3762,0.25,1.0,true,false,false,false,33.45,0.19,35.05,,2026-11-28T18:29:05.878
+251,631.474,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1313,0.3271,0.25,1.0,true,false,false,false,35.88,0.17,37.35,,2026-11-28T18:29:05.972
+252,631.57,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1356,0.3095,0.25,1.0,true,false,true,false,36.1,0.174,37.59,,2026-11-28T18:29:06.069
+253,631.662,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1471,0.2641,0.25,1.0,true,false,false,false,31.46,0.21,33.31,,2026-11-28T18:29:06.161
+254,631.771,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1568,0.2275,0.25,1.0,true,false,false,false,46.07,0.179,47.96,,2026-11-28T18:29:06.270
+255,636.041,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1398,0.2925,0.25,1.0,true,true,false,false,30.6,0.174,32.16,,2026-11-28T18:29:10.539
+256,636.222,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1327,0.3214,0.25,1.0,true,false,false,false,38.36,0.171,39.8,,2026-11-28T18:29:10.721
+257,636.314,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1178,0.3847,0.25,1.0,true,false,false,false,33.56,0.169,35.03,,2026-11-28T18:29:10.813
+258,636.408,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1161,0.3919,0.25,1.0,true,false,true,false,31.72,0.177,33.17,,2026-11-28T18:29:10.907
+259,636.506,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1243,0.3566,0.25,1.0,true,false,false,false,33.76,0.291,36.66,,2026-11-28T18:29:11.005
+260,636.604,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1283,0.3395,0.25,1.0,true,false,false,false,33.61,0.177,35.18,,2026-11-28T18:29:11.103
+261,636.706,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1411,0.2876,0.25,1.0,true,false,false,false,37.41,0.187,39.11,,2026-11-28T18:29:11.205
+262,636.801,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1483,0.2595,0.25,1.0,true,false,false,false,33.74,0.172,35.23,,2026-11-28T18:29:11.300
+263,636.894,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1541,0.2374,0.25,1.0,true,false,false,true,33.06,0.18,34.49,prints/TRIGGER_R5_003_t0636s_Pinca_Indicador-Polegar.png,2026-11-28T18:29:11.393
+264,637.144,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1564,0.2291,0.25,1.0,true,true,false,false,55.87,0.256,57.81,,2026-11-28T18:29:11.836
+265,637.245,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1578,0.2241,0.25,1.0,true,false,false,false,32.52,0.184,34.07,,2026-11-28T18:29:11.938
+266,645.971,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1554,0.2327,0.25,1.0,true,true,false,false,33.85,0.171,35.37,,2026-11-28T18:29:20.663
+267,646.072,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1521,0.245,0.25,1.0,true,false,false,false,32.44,0.174,33.79,,2026-11-28T18:29:20.765
+268,646.169,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1537,0.2391,0.25,1.0,true,false,false,false,33.5,0.187,35.22,,2026-11-28T18:29:20.862
+269,646.267,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1568,0.2275,0.25,1.0,true,false,false,false,36.65,0.169,38.16,,2026-11-28T18:29:20.960
+270,646.364,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1616,0.2101,0.25,1.0,true,false,true,false,36.51,0.17,37.94,,2026-11-28T18:29:21.057
+271,646.458,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1643,0.2007,0.25,1.0,true,false,false,false,35.61,0.17,36.97,,2026-11-28T18:29:21.151
+272,655.876,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1542,0.2373,0.25,1.0,true,true,false,false,33.39,0.173,34.87,,2026-11-28T18:29:30.569
+273,655.977,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1504,0.2515,0.25,1.0,true,false,false,false,34.16,0.179,35.64,,2026-11-28T18:29:30.670
+274,656.074,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1487,0.2578,0.25,1.0,true,false,false,false,31.17,0.333,32.89,,2026-11-28T18:29:30.766
+275,656.174,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1457,0.2695,0.25,1.0,true,false,false,false,36.08,0.172,37.65,,2026-11-28T18:29:30.867
+276,656.274,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1508,0.2501,0.25,1.0,true,false,true,false,39.3,0.17,40.73,,2026-11-28T18:29:30.967
+277,656.374,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Punho Fechado,0.1572,0.2262,0.25,1.0,true,false,false,false,38.77,0.293,41.41,,2026-11-28T18:29:31.067
+278,673.306,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1491,0.2565,0.25,1.0,true,true,false,false,51.15,0.312,53.41,,2026-11-28T18:29:48.000
+279,674.218,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1417,0.2849,0.25,1.0,true,false,false,false,33.58,0.289,35.84,,2026-11-28T18:29:48.911
+280,674.321,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Mão Aberta,0.1585,0.2215,0.25,1.0,true,true,false,false,39.98,0.173,41.73,,2026-11-28T18:29:49.014
+281,679.904,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1392,0.2951,0.25,1.0,true,true,false,false,33.08,0.349,34.82,,2026-11-28T18:29:54.596
+282,680.005,F3_MOVIMENTOS_COTIDIANOS,Fase 3/4: Gestos Incidentais,B,Autor,Pinça Indicador-Polegar,0.1604,0.2145,0.25,1.0,true,false,false,false,33.7,0.172,35.43,,2026-11-28T18:29:54.698

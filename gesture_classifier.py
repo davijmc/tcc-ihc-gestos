@@ -372,10 +372,11 @@ class GestureClassifier:
             return static_dist
 
         # Múltiplas mãos visíveis: prioriza a mão com mesma lateralidade
-        if hands_info and ref_handedness:
+        if hands_info and ref_handedness and ref_handedness != "Both":
             for i, h in enumerate(hands_info[:2]):
                 if h.get("handedness", "") == ref_handedness:
                     return landmark_distance(ref, obs_lms[i])
+            return min(landmark_distance(ref, obs_lms[0]), landmark_distance(ref, obs_lms[1])) * 1.15
 
         return min(landmark_distance(ref, obs_lms[0]), landmark_distance(ref, obs_lms[1]))
 
